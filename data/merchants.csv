@@ -1,0 +1,301 @@
+merchant_id,merchant_vpa_or_tid,merchant_name,mcc_code,merchant_category,merchant_type,city,state,onboarding_date,merchant_risk_tier
+500001,krishnaclinic84289@okhdfcbank,Krishna Clinic,8062,Healthcare,Offline,Patna,Bihar,2022-02-17,Low
+500002,TID69069696,City Snacks Corner,5814,Fast Food & Cafes,Offline,Bengaluru,Karnataka,2018-03-25,Low
+500003,newbazaar9298@okhdfcbank,New Bazaar,5311,Department Stores,Offline,Surat,Gujarat,2015-11-03,Low
+500004,TID58659028,City Daily Needs,5411,Grocery & Supermarkets,Offline,Hyderabad,Telangana,2016-03-15,Medium
+500005,TID69278733,Sharma Restaurant,5812,Restaurants,Offline,New Delhi,Delhi,2020-10-05,Low
+500006,TID47263222,Prime Textiles,5651,Apparel & Footwear,Offline,New Delhi,Delhi,2016-12-06,Medium
+500007,zippay19832@okicici,ZipPay,5411,Grocery & Supermarkets,Online,,,2015-02-17,Low
+500008,royalbakery61791@okicici,Royal Bakery,5814,Fast Food & Cafes,Offline,Jaipur,Rajasthan,2020-04-26,Low
+500009,TID32741490,Gupta Retail,5311,Department Stores,Offline,Panaji,Goa,2025-09-08,Medium
+500010,metrokiranastore32598@okicici,Metro Kirana Store,5411,Grocery & Supermarkets,Offline,Bengaluru,Karnataka,2023-06-15,Low
+500011,easymart78791@paytm,EasyMart,4121,Taxi & Transport,Online,,,2025-03-06,Low
+500012,balajimedicals7238@okhdfcbank,Balaji Medicals,5912,Pharmacy,Offline,Mumbai,Maharashtra,2022-12-01,Low
+500013,desipay17668@paytm,DesiPay,5399,E-commerce,Online,,,2023-10-14,Low
+500014,TID80043752,Star Cafe,5814,Fast Food & Cafes,Offline,Ahmedabad,Gujarat,2022-05-31,Low
+500015,goride38507@ybl,GoRide,5399,E-commerce,Online,,,2025-11-28,Low
+500016,desimart74869@okhdfcbank,DesiMart,4511,Airlines & Travel,Online,,,2016-08-27,Low
+500017,starfurniture85712@paytm,Star Furniture,5200,Home & Furniture,Offline,Chennai,Tamil Nadu,2018-09-04,Low
+500018,TID80906021,Shree Digital World,5732,Electronics,Offline,Chennai,Tamil Nadu,2015-11-08,Low
+500019,sharmacafe74729@axl,Sharma Cafe,5814,Fast Food & Cafes,Offline,Bhubaneswar,Odisha,2023-12-27,Low
+500020,gobox90059@ybl,GoBox,4121,Taxi & Transport,Online,,,2020-07-24,Low
+500021,metrotelecom52687@okicici,Metro Telecom,4814,Telecom,Online,,,2020-02-15,Low
+500022,metrotelecom43906@okhdfcbank,Metro Telecom,4814,Telecom,Online,,,2020-02-13,Medium
+500023,statemobileservices99217@paytm,State Mobile Services,4814,Telecom,Online,,,2023-11-18,Low
+500024,shopbill49522@paytm,ShopBill,5912,Pharmacy,Online,,,2018-09-23,Low
+500025,citymobileservices34479@okicici,City Mobile Services,4814,Telecom,Online,,,2018-03-02,High
+500026,nationaltelecom19454@okicici,National Telecom,4814,Telecom,Online,,,2019-11-23,Low
+500027,TID30469304,Sai Retail,5311,Department Stores,Offline,Indore,Madhya Pradesh,2018-04-15,Low
+500028,TID86812064,Lakshmi Supermarket,5411,Grocery & Supermarkets,Offline,Kochi,Kerala,2025-11-24,Medium
+500029,statewaterboard50279@okicici,State Water Board,4900,Utilities,Online,,,2018-12-21,Low
+500030,nairfurniture36667@okicici,Nair Furniture,5200,Home & Furniture,Offline,New Delhi,Delhi,2020-03-02,Low
+500031,megabazaar31004@paytm,MegaBazaar,4121,Taxi & Transport,Online,,,2015-02-06,Low
+500032,TID57967420,Krishna Pharmacy,5912,Pharmacy,Offline,Hyderabad,Telangana,2025-03-24,Low
+500033,primebroadband34313@okicici,Prime Broadband,4814,Telecom,Online,,,2019-09-11,Medium
+500034,ganeshpetroleum26674@paytm,Ganesh Petroleum,5541,Fuel,Offline,Mumbai,Maharashtra,2020-03-15,Low
+500035,TID32412502,Global Supermarket,5411,Grocery & Supermarkets,Offline,Chennai,Tamil Nadu,2025-06-16,Low
+500036,TID84574727,New Chemists,5912,Pharmacy,Offline,Mumbai,Maharashtra,2020-04-14,Low
+500037,primebroadband98129@paytm,Prime Broadband,4814,Telecom,Online,,,2015-10-02,Low
+500038,TID38321815,Metro Chai Point,5814,Fast Food & Cafes,Offline,New Delhi,Delhi,2024-11-23,Low
+500039,desikart55571@okhdfcbank,DesiKart,7011,Hotels,Online,,,2024-06-28,Medium
+500040,globaltravels54213@ybl,Global Travels,4121,Taxi & Transport,Offline,Hyderabad,Telangana,2022-04-08,Medium
+500041,cityelectronics7379@ybl,City Electronics,5732,Electronics,Offline,Pune,Maharashtra,2021-05-24,Low
+500042,guptaelectronics92132@okicici,Gupta Electronics,5732,Electronics,Offline,Bengaluru,Karnataka,2022-05-23,Low
+500043,guptabakery5199@okicici,Gupta Bakery,5814,Fast Food & Cafes,Offline,Bhopal,Madhya Pradesh,2022-10-12,Low
+500044,TID54813538,Reddy Cafe,5814,Fast Food & Cafes,Offline,Bengaluru,Karnataka,2016-03-10,Medium
+500045,TID28938293,Star Snacks Corner,5814,Fast Food & Cafes,Offline,Mumbai,Maharashtra,2016-01-09,Low
+500046,TID28016765,New Institute,8211,Education,Offline,Mumbai,Maharashtra,2015-01-21,Low
+500047,nationalbroadband41538@okicici,National Broadband,4814,Telecom,Online,,,2016-07-26,Low
+500048,TID31817553,Krishna Diagnostics,8062,Healthcare,Offline,Pune,Maharashtra,2025-01-30,Low
+500049,metrofootwear33363@axl,Metro Footwear,5651,Apparel & Footwear,Offline,Mumbai,Maharashtra,2017-01-31,Medium
+500050,nationaltelecom99648@ybl,National Telecom,4814,Telecom,Online,,,2021-12-16,Low
+500051,shoppay17648@okicici,ShopPay,5411,Grocery & Supermarkets,Online,,,2018-07-07,Low
+500052,TID28868859,Shree Dhaba,5812,Restaurants,Offline,New Delhi,Delhi,2022-05-30,High
+500053,lakshmikitchen13815@axl,Lakshmi Kitchen,5812,Restaurants,Offline,Hyderabad,Telangana,2020-07-03,Low
+500054,quickdeals4940@paytm,QuickDeals,5399,E-commerce,Online,,,2022-10-07,Low
+500055,TID38013680,Krishna Bazaar,5311,Department Stores,Offline,Kochi,Kerala,2020-05-26,Low
+500056,smartfly53997@ybl,SmartFly,5399,E-commerce,Online,,,2019-11-24,Low
+500057,smartride79602@paytm,SmartRide,5411,Grocery & Supermarkets,Online,,,2022-11-16,Low
+500058,TID56164696,Galaxy Daily Needs,5411,Grocery & Supermarkets,Offline,Mumbai,Maharashtra,2016-01-25,Medium
+500059,metropharmacy70292@paytm,Metro Pharmacy,5912,Pharmacy,Offline,Ahmedabad,Gujarat,2015-10-03,Low
+500060,stargoldhouse14302@ybl,Star Gold House,5944,Jewellery,Offline,Bhopal,Madhya Pradesh,2015-12-31,Low
+500061,TID41147647,New Academy,8211,Education,Offline,Jaipur,Rajasthan,2015-11-13,Medium
+500062,TID94620041,Gupta Fresh Mart,5411,Grocery & Supermarkets,Offline,Indore,Madhya Pradesh,2015-11-28,Low
+500063,nationalbroadband90345@ybl,National Broadband,4814,Telecom,Online,,,2017-05-08,Low
+500064,globalfillingstation94269@okhdfcbank,Global Filling Station,5541,Fuel,Offline,Indore,Madhya Pradesh,2016-08-28,Low
+500065,TID11398326,Patel Kirana Store,5411,Grocery & Supermarkets,Offline,Kochi,Kerala,2019-03-30,Low
+500066,shreekitchen12279@okicici,Shree Kitchen,5812,Restaurants,Offline,Mumbai,Maharashtra,2024-01-09,Low
+500067,shreesupermarket1399@paytm,Shree Supermarket,5411,Grocery & Supermarkets,Offline,Kolkata,West Bengal,2015-02-22,Medium
+500068,TID77630271,Ganesh Hardware,5200,Home & Furniture,Offline,Bhopal,Madhya Pradesh,2016-04-02,Medium
+500069,statemobileservices84914@okhdfcbank,State Mobile Services,4814,Telecom,Online,,,2016-02-05,Medium
+500070,lakshmifuelstation27134@okhdfcbank,Lakshmi Fuel Station,5541,Fuel,Offline,Bengaluru,Karnataka,2021-12-21,Low
+500071,galaxykitchen7404@okhdfcbank,Galaxy Kitchen,5812,Restaurants,Offline,Hyderabad,Telangana,2016-06-04,Low
+500072,TID23828567,Annapurna Kirana Store,5411,Grocery & Supermarkets,Offline,Patna,Bihar,2018-01-04,Medium
+500073,patelfootwear94423@axl,Patel Footwear,5651,Apparel & Footwear,Offline,Lucknow,Uttar Pradesh,2016-11-20,Low
+500074,gofly37862@okhdfcbank,GoFly,5651,Apparel & Footwear,Online,,,2020-11-03,Low
+500075,TID78405069,Patel Chai Point,5814,Fast Food & Cafes,Offline,Jaipur,Rajasthan,2020-10-31,Low
+500076,bharatkart75353@okhdfcbank,BharatKart,4121,Taxi & Transport,Online,,,2020-11-16,Low
+500077,megadeals95276@okicici,MegaDeals,7832,Entertainment,Online,,,2021-07-17,Low
+500078,megamart70664@okhdfcbank,MegaMart,4121,Taxi & Transport,Online,,,2022-11-03,Medium
+500079,easybazaar23206@okicici,EasyBazaar,5399,E-commerce,Online,,,2020-07-05,Low
+500080,happykart54634@ybl,HappyKart,5411,Grocery & Supermarkets,Online,,,2025-11-10,Low
+500081,TID70825863,Lakshmi Garments,5651,Apparel & Footwear,Offline,Kolkata,West Bengal,2018-08-07,Medium
+500082,TID99185007,Galaxy Textiles,5651,Apparel & Footwear,Offline,Kolkata,West Bengal,2023-02-12,Low
+500083,easyride16963@paytm,EasyRide,5399,E-commerce,Online,,,2016-04-25,Low
+500084,sairesidency11485@ybl,Sai Residency,7011,Hotels,Offline,Bengaluru,Karnataka,2023-06-09,Low
+500085,happybox7880@okhdfcbank,HappyBox,5399,E-commerce,Online,,,2021-03-14,Low
+500086,TID98491401,Sai Restaurant,5812,Restaurants,Offline,New Delhi,Delhi,2018-04-04,Low
+500087,desibazaar68603@ybl,DesiBazaar,5912,Pharmacy,Online,,,2018-10-29,Low
+500088,starbakery58551@okhdfcbank,Star Bakery,5814,Fast Food & Cafes,Offline,Kolkata,West Bengal,2018-08-07,Low
+500089,happymart36645@ybl,HappyMart,5732,Electronics,Online,,,2016-12-31,Medium
+500090,zipbill94409@okicici,ZipBill,5912,Pharmacy,Online,,,2018-01-08,Low
+500091,annapurnachaipoint16579@paytm,Annapurna Chai Point,5814,Fast Food & Cafes,Offline,Ahmedabad,Gujarat,2026-03-27,Low
+500092,TID40003300,Sai Cabs,4121,Taxi & Transport,Offline,Coimbatore,Tamil Nadu,2018-12-17,Low
+500093,shopbazaar97294@ybl,ShopBazaar,5912,Pharmacy,Online,,,2024-07-12,Low
+500094,TID51586560,Ganesh Retail,5311,Department Stores,Offline,Bengaluru,Karnataka,2019-08-16,Low
+500095,citymultiplex73204@okhdfcbank,City Multiplex,7832,Entertainment,Offline,Bengaluru,Karnataka,2022-02-23,Low
+500096,TID84033733,Prime Diagnostics,8062,Healthcare,Offline,Surat,Gujarat,2022-11-14,Low
+500097,galaxyhardware70964@ybl,Galaxy Hardware,5200,Home & Furniture,Offline,Pune,Maharashtra,2020-06-25,Low
+500098,bharatpay30192@okhdfcbank,BharatPay,5399,E-commerce,Online,,,2017-08-13,Low
+500099,TID43429826,Krishna Department Store,5311,Department Stores,Offline,Bengaluru,Karnataka,2020-12-20,Low
+500100,ziptrip99046@okicici,ZipTrip,4121,Taxi & Transport,Online,,,2023-08-08,Low
+500101,zipmart17160@paytm,ZipMart,8211,Education,Online,,,2020-06-16,Low
+500102,TID73210523,Annapurna Dhaba,5812,Restaurants,Offline,Indore,Madhya Pradesh,2017-07-05,Low
+500103,TID93046511,Sai Clinic,8062,Healthcare,Offline,Kochi,Kerala,2016-11-16,Low
+500104,TID29684939,Patel Bazaar,5311,Department Stores,Offline,Nagpur,Maharashtra,2019-08-24,Low
+500105,reddyfreshmart11789@okicici,Reddy Fresh Mart,5411,Grocery & Supermarkets,Offline,Bengaluru,Karnataka,2015-12-25,Medium
+500106,zipdeals77251@axl,ZipDeals,4121,Taxi & Transport,Online,,,2024-12-30,Medium
+500107,primecafe22179@ybl,Prime Cafe,5814,Fast Food & Cafes,Offline,Ahmedabad,Gujarat,2016-01-20,Low
+500108,quickride55254@okhdfcbank,QuickRide,5399,E-commerce,Online,,,2020-12-21,Low
+500109,TID77365448,Sai Dhaba,5812,Restaurants,Offline,Bhopal,Madhya Pradesh,2023-10-07,Low
+500110,TID55188108,Star Bazaar,5311,Department Stores,Offline,Jaipur,Rajasthan,2023-08-12,Low
+500111,happydeals75337@axl,HappyDeals,5200,Home & Furniture,Online,,,2024-03-15,Low
+500112,TID73064330,Metro Filling Station,5541,Fuel,Offline,Ahmedabad,Gujarat,2022-10-21,Low
+500113,TID18865198,New Dhaba,5812,Restaurants,Offline,Jaipur,Rajasthan,2016-12-10,Low
+500114,primetelecom51408@okicici,Prime Telecom,4814,Telecom,Online,,,2020-08-15,High
+500115,TID96468250,Patel Fuel Station,5541,Fuel,Offline,Mumbai,Maharashtra,2023-09-12,Medium
+500116,TID55617934,Global Kirana Store,5411,Grocery & Supermarkets,Offline,Mumbai,Maharashtra,2023-01-09,Low
+500117,TID40008457,Balaji Bakery,5814,Fast Food & Cafes,Offline,Ludhiana,Punjab,2021-10-31,Medium
+500118,TID26647194,Balaji Pharmacy,5912,Pharmacy,Offline,Pune,Maharashtra,2018-05-05,Low
+500119,metrofuelstation74458@okicici,Metro Fuel Station,5541,Fuel,Offline,Bengaluru,Karnataka,2020-01-08,Low
+500120,happybill68452@okhdfcbank,HappyBill,7832,Entertainment,Online,,,2017-02-17,Medium
+500121,TID10069740,Shree Restaurant,5812,Restaurants,Offline,Guwahati,Assam,2017-05-04,Medium
+500122,ganeshfashions44859@okicici,Ganesh Fashions,5651,Apparel & Footwear,Offline,Kochi,Kerala,2018-06-11,Low
+500123,quickbox62775@axl,QuickBox,5200,Home & Furniture,Online,,,2023-05-16,Medium
+500124,TID41269176,Prime Fresh Mart,5411,Grocery & Supermarkets,Offline,New Delhi,Delhi,2016-09-02,Low
+500125,galaxyrestaurant97603@okicici,Galaxy Restaurant,5812,Restaurants,Offline,Pune,Maharashtra,2020-12-23,Low
+500126,TID67610970,New Fuel Station,5541,Fuel,Offline,Ahmedabad,Gujarat,2020-10-28,Medium
+500127,metromobileservices75703@ybl,Metro Mobile Services,4814,Telecom,Online,,,2021-04-02,Low
+500128,statepowerdistribution12172@paytm,State Power Distribution,4900,Utilities,Online,,,2025-10-20,Low
+500129,TID77342796,Balaji Electronics,5732,Electronics,Offline,Kolkata,West Bengal,2021-11-10,Low
+500130,godeals57443@paytm,GoDeals,5814,Fast Food & Cafes,Online,,,2021-03-31,Low
+500131,stategasservices60872@ybl,State Gas Services,4900,Utilities,Online,,,2026-05-27,Low
+500132,goride3647@paytm,GoRide,5399,E-commerce,Online,,,2024-03-22,Low
+500133,TID34596420,Reddy Restaurant,5812,Restaurants,Offline,Surat,Gujarat,2020-09-03,Low
+500134,starfillingstation83503@axl,Star Filling Station,5541,Fuel,Offline,New Delhi,Delhi,2016-12-26,Low
+500135,TID53557880,Lakshmi Chemists,5912,Pharmacy,Offline,Noida,Uttar Pradesh,2024-10-02,Low
+500136,TID85980869,Royal Snacks Corner,5814,Fast Food & Cafes,Offline,New Delhi,Delhi,2021-09-26,Low
+500137,krishnabakery5714@axl,Krishna Bakery,5814,Fast Food & Cafes,Offline,Guwahati,Assam,2016-12-15,Low
+500138,starchaipoint42170@ybl,Star Chai Point,5814,Fast Food & Cafes,Offline,Bhopal,Madhya Pradesh,2022-09-11,Low
+500139,TID57082379,Reddy Medicals,5912,Pharmacy,Offline,Mumbai,Maharashtra,2024-08-28,Low
+500140,primepowerdistribution56224@axl,Prime Power Distribution,4900,Utilities,Online,,,2020-06-11,Medium
+500141,TID59985173,Krishna Garments,5651,Apparel & Footwear,Offline,Bhubaneswar,Odisha,2017-08-14,Low
+500142,TID99707524,Metro Bazaar,5311,Department Stores,Offline,Nagpur,Maharashtra,2022-05-17,Low
+500143,TID74180874,Royal Chemists,5912,Pharmacy,Offline,New Delhi,Delhi,2020-01-08,Low
+500144,TID79950314,Balaji Fuel Station,5541,Fuel,Offline,New Delhi,Delhi,2015-04-07,Low
+500145,TID56576794,Ganesh Footwear,5651,Apparel & Footwear,Offline,Bengaluru,Karnataka,2024-01-10,Low
+500146,annapurnamedicals30865@paytm,Annapurna Medicals,5912,Pharmacy,Offline,Mumbai,Maharashtra,2019-11-25,Low
+500147,TID65634692,Sai Bazaar,5311,Department Stores,Offline,Guwahati,Assam,2019-05-15,Low
+500148,nationalmobileservices64172@okicici,National Mobile Services,4814,Telecom,Online,,,2021-04-06,Low
+500149,quickpay86817@axl,QuickPay,5411,Grocery & Supermarkets,Online,,,2017-12-21,Low
+500150,TID14015345,Krishna Bakery,5814,Fast Food & Cafes,Offline,Nagpur,Maharashtra,2025-06-25,Low
+500151,primegasservices47823@okicici,Prime Gas Services,4900,Utilities,Online,,,2024-02-09,Low
+500152,pateltextiles49042@ybl,Patel Textiles,5651,Apparel & Footwear,Offline,Guwahati,Assam,2022-12-18,High
+500153,metrokitchen88301@ybl,Metro Kitchen,5812,Restaurants,Offline,Bengaluru,Karnataka,2026-03-20,Low
+500154,metrowaterboard51393@ybl,Metro Water Board,4900,Utilities,Online,,,2021-12-13,High
+500155,TID39284786,Patel Kirana Store,5411,Grocery & Supermarkets,Offline,Nagpur,Maharashtra,2019-10-27,Low
+500156,stategasservices86266@paytm,State Gas Services,4900,Utilities,Online,,,2020-03-30,Low
+500157,TID95019770,Reddy Bhojanalaya,5812,Restaurants,Offline,Noida,Uttar Pradesh,2018-11-17,Low
+500158,TID30723147,Lakshmi Chemists,5912,Pharmacy,Offline,New Delhi,Delhi,2018-12-17,Medium
+500159,starbazaar95152@okhdfcbank,Star Bazaar,5311,Department Stores,Offline,Lucknow,Uttar Pradesh,2020-07-26,Low
+500160,primegasservices64080@paytm,Prime Gas Services,4900,Utilities,Online,,,2021-09-29,Low
+500161,happymart89222@okhdfcbank,HappyMart,4121,Taxi & Transport,Online,,,2017-07-14,Low
+500162,metrochemists22158@okhdfcbank,Metro Chemists,5912,Pharmacy,Offline,Coimbatore,Tamil Nadu,2026-06-22,Low
+500163,nationalmobileservices64599@axl,National Mobile Services,4814,Telecom,Online,,,2022-06-24,Low
+500164,metrodhaba5084@ybl,Metro Dhaba,5812,Restaurants,Offline,Bengaluru,Karnataka,2022-08-16,Low
+500165,bharatbill93882@ybl,BharatBill,5399,E-commerce,Online,,,2023-01-29,Low
+500166,shreesnackscorner34115@okhdfcbank,Shree Snacks Corner,5814,Fast Food & Cafes,Offline,New Delhi,Delhi,2020-03-10,Low
+500167,easykart14304@paytm,EasyKart,5399,E-commerce,Online,,,2015-03-02,Low
+500168,TID19017665,New Bhojanalaya,5812,Restaurants,Offline,Bengaluru,Karnataka,2026-05-21,Medium
+500169,happypay70483@okicici,HappyPay,4121,Taxi & Transport,Online,,,2025-02-07,Low
+500170,TID49751082,Reddy Daily Needs,5411,Grocery & Supermarkets,Offline,Chennai,Tamil Nadu,2019-04-23,Low
+500171,happyride24852@okicici,HappyRide,4121,Taxi & Transport,Online,,,2021-12-06,Low
+500172,primefillingstation88857@paytm,Prime Filling Station,5541,Fuel,Offline,Nagpur,Maharashtra,2025-01-29,Low
+500173,citymobileservices96011@okhdfcbank,City Mobile Services,4814,Telecom,Online,,,2017-05-22,Low
+500174,stardepartmentstore35908@okhdfcbank,Star Department Store,5311,Department Stores,Offline,Mumbai,Maharashtra,2022-01-25,Medium
+500175,TID42655202,Gupta Pharmacy,5912,Pharmacy,Offline,New Delhi,Delhi,2022-01-25,Low
+500176,TID39079987,Gupta Kirana Store,5411,Grocery & Supermarkets,Offline,Bengaluru,Karnataka,2019-02-21,Low
+500177,TID56814887,Reddy Garments,5651,Apparel & Footwear,Offline,Coimbatore,Tamil Nadu,2025-06-29,Medium
+500178,annapurnakitchen69226@okicici,Annapurna Kitchen,5812,Restaurants,Offline,Pune,Maharashtra,2015-10-18,Low
+500179,TID78574126,Annapurna Bhojanalaya,5812,Restaurants,Offline,Bengaluru,Karnataka,2023-12-05,Low
+500180,primetransport61408@okhdfcbank,Prime Transport,4121,Taxi & Transport,Offline,Bengaluru,Karnataka,2018-06-29,Low
+500181,krishnadhaba93288@okicici,Krishna Dhaba,5812,Restaurants,Offline,Guwahati,Assam,2024-08-15,Low
+500182,TID45725798,Metro Fuel Station,5541,Fuel,Offline,Bengaluru,Karnataka,2022-05-24,Medium
+500183,TID33380246,Reddy Textiles,5651,Apparel & Footwear,Offline,Noida,Uttar Pradesh,2015-10-06,Low
+500184,happydeals64935@paytm,HappyDeals,4511,Airlines & Travel,Online,,,2017-10-29,Medium
+500185,easykart3116@okicici,EasyKart,5399,E-commerce,Online,,,2016-12-05,Low
+500186,TID74333253,Shree Clinic,8062,Healthcare,Offline,Chennai,Tamil Nadu,2017-04-01,Low
+500187,TID92103845,Sai Footwear,5651,Apparel & Footwear,Offline,Jaipur,Rajasthan,2016-05-22,Low
+500188,TID24689510,Ganesh Gold House,5944,Jewellery,Offline,Bhopal,Madhya Pradesh,2022-07-06,Low
+500189,reddymedicals16470@okhdfcbank,Reddy Medicals,5912,Pharmacy,Offline,Noida,Uttar Pradesh,2019-04-30,Low
+500190,happybox59658@ybl,HappyBox,5912,Pharmacy,Online,,,2020-10-24,Low
+500191,reddykiranastore391@okicici,Reddy Kirana Store,5411,Grocery & Supermarkets,Offline,Panaji,Goa,2021-07-16,Low
+500192,TID78322984,Sai Bazaar,5311,Department Stores,Offline,Jaipur,Rajasthan,2025-08-21,Low
+500193,TID98112948,Shree Cafe,5814,Fast Food & Cafes,Offline,Ludhiana,Punjab,2018-12-05,Medium
+500194,TID73034106,Prime Textiles,5651,Apparel & Footwear,Offline,Pune,Maharashtra,2015-04-02,Low
+500195,bharatkart83606@okicici,BharatKart,5399,E-commerce,Online,,,2023-09-16,Low
+500196,TID25965103,Sai Home Decor,5200,Home & Furniture,Offline,Patna,Bihar,2023-07-10,Low
+500197,happyfly89789@axl,HappyFly,5912,Pharmacy,Online,,,2016-03-18,Low
+500198,TID44938265,Prime Kitchen,5812,Restaurants,Offline,Surat,Gujarat,2015-06-04,Low
+500199,TID43850512,Sai Restaurant,5812,Restaurants,Offline,Mumbai,Maharashtra,2020-12-08,Medium
+500200,TID17667362,Patel Chemists,5912,Pharmacy,Offline,New Delhi,Delhi,2024-10-20,Low
+500201,citybhojanalaya10225@axl,City Bhojanalaya,5812,Restaurants,Offline,Nagpur,Maharashtra,2025-12-13,High
+500202,TID94420050,Star Bakery,5814,Fast Food & Cafes,Offline,Jaipur,Rajasthan,2017-01-07,Low
+500203,TID16375038,Krishna Dhaba,5812,Restaurants,Offline,Mysuru,Karnataka,2019-03-21,Low
+500204,TID76439343,Metro Garments,5651,Apparel & Footwear,Offline,Hyderabad,Telangana,2023-08-29,Low
+500205,TID84411497,Gupta Fashions,5651,Apparel & Footwear,Offline,Surat,Gujarat,2015-03-27,Medium
+500206,TID89422148,Shree Restaurant,5812,Restaurants,Offline,Guwahati,Assam,2018-04-21,Medium
+500207,TID68113976,Metro Fresh Mart,5411,Grocery & Supermarkets,Offline,Hyderabad,Telangana,2020-10-03,Low
+500208,primemobileservices6126@okicici,Prime Mobile Services,4814,Telecom,Online,,,2019-05-07,Low
+500209,primemobileservices55666@ybl,Prime Mobile Services,4814,Telecom,Online,,,2022-06-10,Low
+500210,gokart1081@axl,GoKart,5814,Fast Food & Cafes,Online,,,2017-09-12,Low
+500211,TID91195277,Nair Mobiles,5732,Electronics,Offline,Ludhiana,Punjab,2020-06-09,Low
+500212,TID60793424,Sharma School,8211,Education,Offline,Kolkata,West Bengal,2016-01-24,Low
+500213,guptahospital49865@okicici,Gupta Hospital,8062,Healthcare,Offline,Mumbai,Maharashtra,2020-08-25,High
+500214,TID81691128,Krishna Cabs,4121,Taxi & Transport,Offline,Mumbai,Maharashtra,2018-07-13,Medium
+500215,TID36382913,Patel Fashions,5651,Apparel & Footwear,Offline,Chennai,Tamil Nadu,2020-07-31,Low
+500216,goride34148@okicici,GoRide,4121,Taxi & Transport,Online,,,2022-09-04,Low
+500217,nairsupermarket19006@okhdfcbank,Nair Supermarket,5411,Grocery & Supermarkets,Offline,Bengaluru,Karnataka,2018-11-10,Medium
+500218,nationalwaterboard45743@paytm,National Water Board,4900,Utilities,Online,,,2015-07-02,Low
+500219,royalgarments46925@axl,Royal Garments,5651,Apparel & Footwear,Offline,Pune,Maharashtra,2017-12-29,Low
+500220,metrotelecom30070@ybl,Metro Telecom,4814,Telecom,Online,,,2016-12-10,Low
+500221,TID35671525,Gupta Bakery,5814,Fast Food & Cafes,Offline,Pune,Maharashtra,2016-03-13,Medium
+500222,nationalpowerdistribution96120@axl,National Power Distribution,4900,Utilities,Online,,,2015-10-10,Medium
+500223,citymobileservices84418@okhdfcbank,City Mobile Services,4814,Telecom,Online,,,2022-05-25,Medium
+500224,TID47385571,Nair Department Store,5311,Department Stores,Offline,Bengaluru,Karnataka,2015-08-13,Low
+500225,TID60717584,Sai Digital World,5732,Electronics,Offline,Mumbai,Maharashtra,2024-10-23,Medium
+500226,TID76656285,Ganesh Chemists,5912,Pharmacy,Offline,Surat,Gujarat,2015-04-16,Low
+500227,TID65647456,Lakshmi Kitchen,5812,Restaurants,Offline,Surat,Gujarat,2017-04-12,Low
+500228,gomart56001@okicici,GoMart,4511,Airlines & Travel,Online,,,2022-06-17,Low
+500229,saihardware168@paytm,Sai Hardware,5200,Home & Furniture,Offline,Bhubaneswar,Odisha,2016-10-03,Low
+500230,metrowaterboard7431@axl,Metro Water Board,4900,Utilities,Online,,,2020-04-12,Low
+500231,globaldailyneeds23574@okhdfcbank,Global Daily Needs,5411,Grocery & Supermarkets,Offline,Patna,Bihar,2020-06-15,Low
+500232,shreecabs51138@ybl,Shree Cabs,4121,Taxi & Transport,Offline,Kolkata,West Bengal,2024-06-14,Low
+500233,TID12518537,Prime Fashions,5651,Apparel & Footwear,Offline,Pune,Maharashtra,2021-01-24,Medium
+500234,globaldhaba28610@paytm,Global Dhaba,5812,Restaurants,Offline,Bengaluru,Karnataka,2025-05-11,Low
+500235,TID77276246,Sharma Pharmacy,5912,Pharmacy,Offline,Coimbatore,Tamil Nadu,2019-02-27,Low
+500236,TID36069171,Sharma Restaurant,5812,Restaurants,Offline,Guwahati,Assam,2025-06-30,Low
+500237,TID36242910,Prime Cabs,4121,Taxi & Transport,Offline,New Delhi,Delhi,2017-05-30,Low
+500238,TID76388143,Lakshmi Digital World,5732,Electronics,Offline,Noida,Uttar Pradesh,2022-06-02,Low
+500239,TID45171678,Galaxy Cafe,5814,Fast Food & Cafes,Offline,Nagpur,Maharashtra,2025-04-13,Low
+500240,TID31135388,Global Furniture,5200,Home & Furniture,Offline,Hyderabad,Telangana,2025-08-05,Low
+500241,TID54248231,Royal Chai Point,5814,Fast Food & Cafes,Offline,Hyderabad,Telangana,2023-08-12,Low
+500242,statetelecom34439@okicici,State Telecom,4814,Telecom,Online,,,2016-05-25,Low
+500243,citypowerdistribution70055@okicici,City Power Distribution,4900,Utilities,Online,,,2026-05-06,Medium
+500244,TID13275833,Sharma Garments,5651,Apparel & Footwear,Offline,New Delhi,Delhi,2023-08-23,High
+500245,TID76123454,Ganesh Garments,5651,Apparel & Footwear,Offline,Mumbai,Maharashtra,2019-07-16,Low
+500246,TID92830750,Sai Petroleum,5541,Fuel,Offline,Surat,Gujarat,2024-10-04,Medium
+500247,megabazaar82794@okhdfcbank,MegaBazaar,5200,Home & Furniture,Online,,,2015-05-13,Low
+500248,easyride74698@okhdfcbank,EasyRide,5651,Apparel & Footwear,Online,,,2021-04-12,Low
+500249,TID56465276,Patel Snacks Corner,5814,Fast Food & Cafes,Offline,Bhopal,Madhya Pradesh,2018-06-21,Low
+500250,ganeshcafe2461@paytm,Ganesh Cafe,5814,Fast Food & Cafes,Offline,Patna,Bihar,2019-09-19,Low
+500251,sairetail9411@paytm,Sai Retail,5311,Department Stores,Offline,Ludhiana,Punjab,2019-03-25,Low
+500252,globaldailyneeds59394@okicici,Global Daily Needs,5411,Grocery & Supermarkets,Offline,Lucknow,Uttar Pradesh,2016-11-21,Low
+500253,starchaipoint27965@okhdfcbank,Star Chai Point,5814,Fast Food & Cafes,Offline,Ahmedabad,Gujarat,2023-04-06,Low
+500254,statepowerdistribution71317@paytm,State Power Distribution,4900,Utilities,Online,,,2019-02-15,Low
+500255,TID40236678,Metro Kitchen,5812,Restaurants,Offline,Bhopal,Madhya Pradesh,2023-05-08,Medium
+500256,TID30723625,New Daily Needs,5411,Grocery & Supermarkets,Offline,Mumbai,Maharashtra,2017-07-14,Medium
+500257,primekitchen82184@paytm,Prime Kitchen,5812,Restaurants,Offline,Bengaluru,Karnataka,2019-06-06,Low
+500258,TID55433685,Sai Furniture,5200,Home & Furniture,Offline,Mumbai,Maharashtra,2019-10-08,Medium
+500259,TID67935665,Sharma Hardware,5200,Home & Furniture,Offline,Chennai,Tamil Nadu,2018-05-18,Low
+500260,desikart77088@axl,DesiKart,5411,Grocery & Supermarkets,Online,,,2018-11-21,Low
+500261,gotrip70001@ybl,GoTrip,4511,Airlines & Travel,Online,,,2015-10-27,Low
+500262,gobazaar77091@axl,GoBazaar,5912,Pharmacy,Online,,,2020-07-03,Medium
+500263,bharatmart23348@okicici,BharatMart,4511,Airlines & Travel,Online,,,2024-11-19,Medium
+500264,galaxyfreshmart3094@axl,Galaxy Fresh Mart,5411,Grocery & Supermarkets,Offline,Bengaluru,Karnataka,2017-06-16,Low
+500265,TID31429795,Balaji Travels,4121,Taxi & Transport,Offline,Mumbai,Maharashtra,2020-04-01,Low
+500266,reddychemists26932@paytm,Reddy Chemists,5912,Pharmacy,Offline,Bengaluru,Karnataka,2020-03-27,Low
+500267,zipmart80765@ybl,ZipMart,4121,Taxi & Transport,Online,,,2021-01-15,Low
+500268,TID27639312,Ganesh Cinemas,7832,Entertainment,Offline,Surat,Gujarat,2025-11-13,Low
+500269,desifly48171@ybl,DesiFly,7832,Entertainment,Online,,,2020-03-10,Low
+500270,balajiinstitute518@paytm,Balaji Institute,8211,Education,Offline,Chennai,Tamil Nadu,2019-07-10,Low
+500271,quickkart33527@okhdfcbank,QuickKart,4121,Taxi & Transport,Online,,,2024-12-07,Low
+500272,smartbox6333@paytm,SmartBox,5399,E-commerce,Online,,,2015-10-26,Low
+500273,TID78584458,Krishna Dhaba,5812,Restaurants,Offline,Kolkata,West Bengal,2017-06-15,Low
+500274,TID88082969,Gupta Fresh Mart,5411,Grocery & Supermarkets,Offline,Chennai,Tamil Nadu,2015-10-01,Low
+500275,TID91693426,Nair Chai Point,5814,Fast Food & Cafes,Offline,Pune,Maharashtra,2019-08-15,Low
+500276,TID11366844,Sai Restaurant,5812,Restaurants,Offline,Surat,Gujarat,2015-10-03,Low
+500277,globalcafe48925@ybl,Global Cafe,5814,Fast Food & Cafes,Offline,New Delhi,Delhi,2026-05-25,Low
+500278,TID75624503,New Fresh Mart,5411,Grocery & Supermarkets,Offline,New Delhi,Delhi,2022-08-23,Medium
+500279,TID40230523,Sai Fuel Station,5541,Fuel,Offline,Kolkata,West Bengal,2024-08-06,Medium
+500280,zippay60102@ybl,ZipPay,5399,E-commerce,Online,,,2024-03-24,Low
+500281,lakshmifreshmart67836@okicici,Lakshmi Fresh Mart,5411,Grocery & Supermarkets,Offline,Hyderabad,Telangana,2025-12-17,Low
+500282,TID81166578,Krishna Chai Point,5814,Fast Food & Cafes,Offline,Bengaluru,Karnataka,2022-09-16,High
+500283,TID54069412,Shree Dhaba,5812,Restaurants,Offline,Bhopal,Madhya Pradesh,2020-10-04,Low
+500284,TID65895987,Global Retail,5311,Department Stores,Offline,Pune,Maharashtra,2024-05-05,Low
+500285,TID24689203,Metro Kirana Store,5411,Grocery & Supermarkets,Offline,Kochi,Kerala,2018-10-08,Low
+500286,krishnafillingstation51369@paytm,Krishna Filling Station,5541,Fuel,Offline,Pune,Maharashtra,2025-08-28,Low
+500287,newkiranastore59004@paytm,New Kirana Store,5411,Grocery & Supermarkets,Offline,Coimbatore,Tamil Nadu,2026-05-21,Low
+500288,primewaterboard47974@paytm,Prime Water Board,4900,Utilities,Online,,,2022-08-29,Low
+500289,TID56447730,Gupta Footwear,5651,Apparel & Footwear,Offline,New Delhi,Delhi,2022-05-21,Low
+500290,metrodailyneeds58591@okicici,Metro Daily Needs,5411,Grocery & Supermarkets,Offline,Hyderabad,Telangana,2018-06-02,Low
+500291,TID66235408,Shree Retail,5311,Department Stores,Offline,Pune,Maharashtra,2022-11-22,High
+500292,TID55340422,Global Supermarket,5411,Grocery & Supermarkets,Offline,Mumbai,Maharashtra,2023-07-20,Low
+500293,metromobileservices96361@okicici,Metro Mobile Services,4814,Telecom,Online,,,2015-06-06,Low
+500294,smarttrip84619@ybl,SmartTrip,5399,E-commerce,Online,,,2019-04-15,Medium
+500295,TID18741077,Lakshmi Inn,7011,Hotels,Offline,Ahmedabad,Gujarat,2018-04-21,Low
+500296,statewaterboard22891@okhdfcbank,State Water Board,4900,Utilities,Online,,,2021-02-14,Medium
+500297,gokart58117@okhdfcbank,GoKart,5814,Fast Food & Cafes,Online,,,2025-10-22,Low
+500298,nationalwaterboard29286@okhdfcbank,National Water Board,4900,Utilities,Online,,,2016-10-25,Medium
+500299,TID26128446,Star Chai Point,5814,Fast Food & Cafes,Offline,Pune,Maharashtra,2015-06-10,Medium
+500300,gokart38832@okhdfcbank,GoKart,5912,Pharmacy,Online,,,2023-03-25,High

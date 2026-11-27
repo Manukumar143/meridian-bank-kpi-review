@@ -1,0 +1,6 @@
+data/transactions.csv
+data/exports/
+*.pbix.bak
+.ipynb_checkpoints/
+progress_log.docx
+Project_30_Day_Plan.pdf

@@ -1,0 +1,639 @@
+employee_id,employee_code,full_name,designation,department,branch_id,date_of_joining,date_of_exit,employment_status,grade,reporting_manager_id
+10001,MB200001,Swati Sandhu,Branch Manager,Branch Banking,1001,2020-05-17,,Active,M3,10633
+10002,MB160002,Rekha Mehta,Operations Officer,Branch Operations,1001,2016-10-22,,Active,M2,10001
+10003,MB240003,Sachin Patel,Teller,Branch Operations,1001,2024-12-18,,Active,C1,10001
+10004,MB250004,Suresh Sandhu,Teller,Branch Operations,1001,2025-05-13,,Active,C1,10001
+10005,MB250005,Shalini Ghosh,Personal Banker,Branch Banking,1001,2025-09-14,,Active,M1,10001
+10006,MB210006,Usha Chatterjee,Sales Officer,Retail Liabilities Sales,1001,2021-04-01,,Active,M1,10001
+10007,MB240007,Dinesh Reddy,Relationship Manager,Wealth & Priority Banking,1001,2024-10-14,,Active,M2,10001
+10008,MB220008,Sunil Yadav,Credit Officer,Retail Assets,1001,2022-09-02,,Active,M2,10001
+10009,MB190009,Imran Menon,Relationship Manager,Wealth & Priority Banking,1001,2019-06-16,,Active,M2,10001
+10010,MB190010,Ayesha Gupta,Teller,Branch Operations,1001,2019-01-03,,Active,C1,10001
+10011,MB210011,Thomas Jain,Sales Officer,Retail Liabilities Sales,1001,2021-06-12,,Active,M1,10001
+10012,MB050012,Usha Sharma,Branch Manager,Branch Banking,1002,2005-07-30,,Active,M4,10634
+10013,MB080013,Kiran Das,Operations Officer,Branch Operations,1002,2008-06-22,,Active,M2,10012
+10014,MB200014,Pradeep Patil,Teller,Branch Operations,1002,2020-02-16,,Active,C1,10012
+10015,MB250015,Rohan Dsouza,Teller,Branch Operations,1002,2025-06-04,,Active,C1,10012
+10016,MB140016,Manoj Chatterjee,Personal Banker,Branch Banking,1002,2014-09-27,,Active,M1,10012
+10017,MB030017,Meera Yadav,Sales Officer,Retail Liabilities Sales,1002,2003-06-19,,Active,M1,10012
+10018,MB040018,Sunil Shetty,Relationship Manager,Wealth & Priority Banking,1002,2004-04-15,,Active,M2,10012
+10019,MB050019,Geeta Joshi,Credit Officer,Retail Assets,1002,2005-11-06,,Active,M3,10012
+10020,MB090020,Radhika Tiwari,Relationship Manager,Wealth & Priority Banking,1002,2009-03-03,,Active,M2,10012
+10021,MB980021,Sandeep Chatterjee,Teller,Branch Operations,1002,1998-11-14,,Active,C1,10012
+10022,MB190022,Arjun Ghosh,Sales Officer,Retail Liabilities Sales,1002,2019-01-05,,Active,M1,10012
+10023,MB140023,Prakash Kumar,Personal Banker,Branch Banking,1002,2014-03-06,2015-10-30,Resigned,M1,
+10024,MB150024,Kiran Chavan,Branch Manager,Branch Banking,1003,2015-04-06,,Active,M4,10635
+10025,MB180025,Jyoti Gill,Operations Officer,Branch Operations,1003,2018-10-19,,Active,M2,10024
+10026,MB130026,Sachin Pillai,Teller,Branch Operations,1003,2013-07-29,,Active,C1,10024
+10027,MB210027,Suresh Gill,Teller,Branch Operations,1003,2021-02-03,,Active,C1,10024
+10028,MB140028,Vikram Reddy,Personal Banker,Branch Banking,1003,2014-07-04,,Active,M1,10024
+10029,MB190029,Simran Iyer,Sales Officer,Retail Liabilities Sales,1003,2019-08-07,,Active,M1,10024
+10030,MB140030,Radhika Patil,Relationship Manager,Wealth & Priority Banking,1003,2014-01-24,,Active,M2,10024
+10031,MB250031,Sangeeta Banerjee,Credit Officer,Retail Assets,1003,2025-11-02,,Active,M2,10024
+10032,MB120032,Lakshmi Pillai,Operations Officer,Branch Operations,1003,2012-07-12,2016-07-11,Resigned,M2,
+10033,MB200033,Ishita Chavan,Operations Officer,Branch Operations,1003,2020-08-17,2025-02-17,Retired,M2,
+10034,MB120034,Naveen Agarwal,Branch Manager,Branch Banking,1004,2012-12-20,,Active,M4,10636
+10035,MB190035,Karthik Chavan,Operations Officer,Branch Operations,1004,2019-10-10,,Active,M2,10034
+10036,MB150036,Gurpreet Sheikh,Teller,Branch Operations,1004,2015-08-31,,Active,C1,10034
+10037,MB150037,Farah Deshpande,Teller,Branch Operations,1004,2015-06-14,,Active,C1,10034
+10038,MB160038,Srinivas Chatterjee,Personal Banker,Branch Banking,1004,2016-02-23,,Active,M1,10034
+10039,MB250039,Siddharth Nair,Sales Officer,Retail Liabilities Sales,1004,2025-12-06,,Active,M1,10034
+10040,MB090040,Arun Khan,Relationship Manager,Wealth & Priority Banking,1004,2009-04-29,,Active,M2,10034
+10041,MB110041,Sunita Jain,Credit Officer,Retail Assets,1004,2011-10-14,,Active,M2,10034
+10042,MB160042,Kiran Verma,Operations Officer,Branch Operations,1004,2016-08-16,2021-12-31,Resigned,M2,
+10043,MB070043,Dinesh Sinha,Branch Manager,Branch Banking,1005,2007-09-12,,Active,M3,10635
+10044,MB090044,Harish Menon,Operations Officer,Branch Operations,1005,2009-06-27,,Active,M2,10043
+10045,MB130045,Deepa Singh,Teller,Branch Operations,1005,2013-07-12,,Active,C1,10043
+10046,MB140046,Madhuri Tiwari,Teller,Branch Operations,1005,2014-07-25,,Active,C1,10043
+10047,MB040047,Pallavi Khan,Personal Banker,Branch Banking,1005,2004-12-21,,Active,M1,10043
+10048,MB210048,Vivek Mehta,Sales Officer,Retail Liabilities Sales,1005,2021-06-21,,Active,M1,10043
+10049,MB240049,Thomas Gill,Relationship Manager,Wealth & Priority Banking,1005,2024-08-24,,Active,M3,10043
+10050,MB070050,Siddharth Iyer,Credit Officer,Retail Assets,1005,2007-09-24,,Active,M3,10043
+10051,MB220051,Abhishek Dsouza,Branch Manager,Branch Banking,1006,2022-07-01,,Active,M3,10637
+10052,MB240052,Rajesh Rao,Operations Officer,Branch Operations,1006,2024-08-06,,Active,M2,10051
+10053,MB190053,Roshni Shah,Teller,Branch Operations,1006,2019-02-08,,Active,C1,10051
+10054,MB190054,Gaurav Mehta,Teller,Branch Operations,1006,2019-08-18,,Active,C1,10051
+10055,MB210055,Gaurav Bhat,Personal Banker,Branch Banking,1006,2021-07-04,,Active,M1,10051
+10056,MB160056,Suresh Yadav,Sales Officer,Retail Liabilities Sales,1006,2016-02-16,,Active,M1,10051
+10057,MB260057,Naveen Dsouza,Relationship Manager,Wealth & Priority Banking,1006,2026-01-20,,Active,M2,10051
+10058,MB160058,Ishita Chatterjee,Credit Officer,Retail Assets,1006,2016-01-04,,Active,M3,10051
+10059,MB170059,Kunal Malhotra,Relationship Manager,Wealth & Priority Banking,1006,2017-11-05,,Active,M3,10051
+10060,MB190060,Harpreet Mishra,Teller,Branch Operations,1006,2019-09-03,,Active,C1,10051
+10061,MB230061,Amit Hegde,Sales Officer,Retail Liabilities Sales,1006,2023-06-24,,Active,M1,10051
+10062,MB160062,Anil Mukherjee,Branch Manager,Branch Banking,1007,2016-04-27,,Active,M3,10633
+10063,MB200063,Divya Shetty,Operations Officer,Branch Operations,1007,2020-08-31,,Active,M2,10062
+10064,MB200064,Anil Shetty,Teller,Branch Operations,1007,2020-07-03,,Active,C1,10062
+10065,MB260065,Sneha Yadav,Teller,Branch Operations,1007,2026-07-06,,Active,C1,10062
+10066,MB170066,Harpreet Gill,Personal Banker,Branch Banking,1007,2017-10-22,,Active,M1,10062
+10067,MB170067,Manoj Singh,Sales Officer,Retail Liabilities Sales,1007,2017-08-09,,Active,M1,10062
+10068,MB160068,Priya Menon,Relationship Manager,Wealth & Priority Banking,1007,2016-01-13,,Active,M3,10062
+10069,MB190069,Ishita Yadav,Credit Officer,Retail Assets,1007,2019-07-15,,Active,M2,10062
+10070,MB130070,Mohit Joshi,Teller,Branch Operations,1007,2013-12-26,2023-07-01,Retired,C1,
+10071,MB230071,Siddharth Menon,Operations Officer,Branch Operations,1008,2023-12-28,,Active,M2,10633
+10072,MB170072,Deepak Patil,Teller,Branch Operations,1008,2017-08-24,,Active,C1,10633
+10073,MB180073,Nitin Patel,Sales Officer,Retail Liabilities Sales,1008,2018-02-23,2020-11-18,Terminated,M1,
+10074,MB130074,Bhavna Sharma,Branch Manager,Branch Banking,1009,2013-09-02,,Active,M3,10638
+10075,MB030075,Sunil Kulkarni,Operations Officer,Branch Operations,1009,2003-05-04,,Active,M2,10074
+10076,MB140076,Thomas Bhat,Teller,Branch Operations,1009,2014-07-19,,Active,C1,10074
+10077,MB080077,Bhavna Pandey,Teller,Branch Operations,1009,2008-07-05,,Active,C1,10074
+10078,MB240078,Rekha Joshi,Personal Banker,Branch Banking,1009,2024-02-01,,Active,M1,10074
+10079,MB190079,Rahul Das,Sales Officer,Retail Liabilities Sales,1009,2019-09-26,,Active,M1,10074
+10080,MB070080,Rohan Banerjee,Relationship Manager,Corporate Banking,1009,2007-12-22,,Active,M3,10074
+10081,MB060081,Ayesha Chavan,Credit Officer,Retail Assets,1009,2006-09-21,,Active,M2,10074
+10082,MB180082,Pradeep Shetty,Teller,Branch Operations,1009,2018-10-03,2025-01-23,Terminated,C1,
+10083,MB260083,Imran Pandey,Branch Manager,Branch Banking,1010,2026-04-29,,Active,M3,10637
+10084,MB230084,Farah Naidu,Operations Officer,Branch Operations,1010,2023-03-21,,Active,M2,10083
+10085,MB250085,Gurpreet Reddy,Teller,Branch Operations,1010,2025-03-16,,Active,C1,10083
+10086,MB240086,Neha Kumar,Teller,Branch Operations,1010,2024-11-27,,Active,C1,10083
+10087,MB240087,Faisal Iyer,Personal Banker,Branch Banking,1010,2024-04-15,,Active,M1,10083
+10088,MB220088,Sandeep Kumar,Sales Officer,Retail Liabilities Sales,1010,2022-11-27,,Active,M1,10083
+10089,MB250089,Rajesh Patel,Relationship Manager,Wealth & Priority Banking,1010,2025-11-27,,Active,M2,10083
+10090,MB240090,Jyoti Mehta,Credit Officer,Retail Assets,1010,2024-05-13,,Active,M3,10083
+10091,MB230091,Sandeep Kulkarni,Relationship Manager,Wealth & Priority Banking,1010,2023-04-01,,Active,M2,10083
+10092,MB250092,Karthik Mukherjee,Teller,Branch Operations,1010,2025-04-02,,Active,C1,10083
+10093,MB230093,Madhuri Iyer,Sales Officer,Retail Liabilities Sales,1010,2023-07-30,,Active,M1,10083
+10094,MB220094,Venkatesh Khan,Personal Banker,Branch Banking,1010,2022-10-17,2026-09-15,Resigned,M1,
+10095,MB220095,Sunil Chatterjee,Teller,Branch Operations,1010,2022-10-17,2025-01-14,Resigned,C1,
+10096,MB250096,Komal Sheikh,Branch Manager,Branch Banking,1011,2025-04-01,,Active,M3,10637
+10097,MB110097,Sneha Singh,Operations Officer,Branch Operations,1011,2011-03-18,,Active,M2,10096
+10098,MB130098,Arjun Chavan,Teller,Branch Operations,1011,2013-10-02,,Active,C1,10096
+10099,MB200099,Vikram Saxena,Teller,Branch Operations,1011,2020-12-12,,Active,C1,10096
+10100,MB220100,Bhavna Kulkarni,Personal Banker,Branch Banking,1011,2022-01-04,,Active,M1,10096
+10101,MB090101,Nitin Naidu,Sales Officer,Retail Liabilities Sales,1011,2009-08-23,,Active,M1,10096
+10102,MB250102,Abhishek Reddy,Relationship Manager,Wealth & Priority Banking,1011,2025-06-06,,Active,M3,10096
+10103,MB250103,Sneha Reddy,Credit Officer,Retail Assets,1011,2025-02-08,,Active,M2,10096
+10104,MB190104,Anil Sinha,Personal Banker,Branch Banking,1011,2019-11-27,2026-05-17,Terminated,M1,
+10105,MB180105,Harleen Dsouza,Sales Officer,Retail Liabilities Sales,1011,2018-09-10,2020-03-01,Resigned,M1,
+10106,MB160106,Swati Rao,Branch Manager,Branch Banking,1012,2016-02-10,,Active,M4,10636
+10107,MB090107,Radhika Mukherjee,Operations Officer,Branch Operations,1012,2009-08-31,,Active,M2,10106
+10108,MB130108,Deepak Reddy,Teller,Branch Operations,1012,2013-02-14,,Active,C1,10106
+10109,MB140109,Ayesha Dsouza,Teller,Branch Operations,1012,2014-02-05,,Active,C1,10106
+10110,MB060110,Anil Dsouza,Personal Banker,Branch Banking,1012,2006-01-04,,Active,M1,10106
+10111,MB150111,Harpreet Sandhu,Sales Officer,Retail Liabilities Sales,1012,2015-09-12,,Active,M1,10106
+10112,MB140112,Abhishek Jain,Relationship Manager,Wealth & Priority Banking,1012,2014-06-20,,Active,M2,10106
+10113,MB240113,Pallavi Fernandes,Credit Officer,Retail Assets,1012,2024-10-23,,Active,M2,10106
+10114,MB210114,Aishwarya Kumar,Branch Manager,Branch Banking,1013,2021-01-25,,Active,M4,10637
+10115,MB220115,Sneha Tiwari,Operations Officer,Branch Operations,1013,2022-04-23,,Active,M2,10114
+10116,MB190116,Sandeep Das,Teller,Branch Operations,1013,2019-08-09,,Active,C1,10114
+10117,MB200117,Sanjay Kumar,Teller,Branch Operations,1013,2020-11-08,,Active,C1,10114
+10118,MB200118,Neha Kumar,Personal Banker,Branch Banking,1013,2020-06-19,,Active,M1,10114
+10119,MB240119,Venkatesh Iyer,Sales Officer,Retail Liabilities Sales,1013,2024-09-28,,Active,M1,10114
+10120,MB190120,Madhuri Iyer,Relationship Manager,Wealth & Priority Banking,1013,2019-12-03,,Active,M3,10114
+10121,MB250121,Geeta Pandey,Credit Officer,Retail Assets,1013,2025-04-08,,Active,M3,10114
+10122,MB250122,Prakash Choudhary,Relationship Manager,Wealth & Priority Banking,1013,2025-07-03,,Active,M2,10114
+10123,MB210123,Pradeep Shah,Teller,Branch Operations,1013,2021-05-21,,Active,C1,10114
+10124,MB250124,Harpreet Das,Sales Officer,Retail Liabilities Sales,1013,2025-04-26,,Active,M1,10114
+10125,MB200125,Usha Kapoor,Personal Banker,Branch Banking,1013,2020-04-23,2026-04-11,Resigned,M1,
+10126,MB190126,Vivek Chavan,Branch Manager,Branch Banking,1014,2019-02-28,,Active,M4,10637
+10127,MB190127,Roshni Mishra,Operations Officer,Branch Operations,1014,2019-08-24,,Active,M2,10126
+10128,MB190128,Sunita Kumar,Teller,Branch Operations,1014,2019-06-17,,Active,C1,10126
+10129,MB230129,Manoj Yadav,Teller,Branch Operations,1014,2023-12-23,,Active,C1,10126
+10130,MB200130,Lakshmi Naidu,Personal Banker,Branch Banking,1014,2020-06-22,,Active,M1,10126
+10131,MB240131,Bhavna Tiwari,Sales Officer,Retail Liabilities Sales,1014,2024-08-23,,Active,M1,10126
+10132,MB230132,Harleen Sandhu,Relationship Manager,Wealth & Priority Banking,1014,2023-10-18,,Active,M2,10126
+10133,MB210133,Asha Shah,Credit Officer,Retail Assets,1014,2021-03-21,,Active,M3,10126
+10134,MB250134,Abhishek Kulkarni,Relationship Manager,Wealth & Priority Banking,1014,2025-01-18,,Active,M2,10126
+10135,MB230135,Faisal Verma,Teller,Branch Operations,1014,2023-04-11,,Active,C1,10126
+10136,MB230136,Divya Nair,Sales Officer,Retail Liabilities Sales,1014,2023-07-22,,Active,M1,10126
+10137,MB210137,Rohan Patel,Branch Manager,Branch Banking,1015,2021-11-01,,Active,M3,10637
+10138,MB200138,Venkatesh Joshi,Operations Officer,Branch Operations,1015,2020-01-12,,Active,M2,10137
+10139,MB040139,Arun Gill,Teller,Branch Operations,1015,2004-02-23,,Active,C1,10137
+10140,MB260140,Manoj Singh,Teller,Branch Operations,1015,2026-06-14,,Active,C1,10137
+10141,MB240141,Farah Pillai,Personal Banker,Branch Banking,1015,2024-02-02,,Active,M1,10137
+10142,MB040142,Swati Pillai,Sales Officer,Retail Liabilities Sales,1015,2004-11-21,,Active,M1,10137
+10143,MB050143,Arjun Pillai,Relationship Manager,Wealth & Priority Banking,1015,2005-12-26,,Active,M3,10137
+10144,MB120144,Priya Mishra,Credit Officer,Retail Assets,1015,2012-07-26,,Active,M2,10137
+10145,MB190145,Amit Kumar,Relationship Manager,Wealth & Priority Banking,1015,2019-03-07,,Active,M3,10137
+10146,MB240146,Rajesh Mukherjee,Teller,Branch Operations,1015,2024-01-07,,Active,C1,10137
+10147,MB100147,Kavita Sheikh,Sales Officer,Retail Liabilities Sales,1015,2010-09-17,,Active,M1,10137
+10148,MB160148,Deepak Mishra,Credit Officer,Retail Assets,1015,2016-08-04,2021-11-04,Resigned,M2,
+10149,MB230149,Aishwarya Singh,Branch Manager,Branch Banking,1016,2023-06-11,,Active,M3,10633
+10150,MB230150,Anjali Khan,Operations Officer,Branch Operations,1016,2023-10-14,,Active,M2,10149
+10151,MB230151,Madhuri Kulkarni,Teller,Branch Operations,1016,2023-07-18,,Active,C1,10149
+10152,MB220152,Nitin Sandhu,Teller,Branch Operations,1016,2022-02-13,,Active,C1,10149
+10153,MB260153,Meera Patil,Personal Banker,Branch Banking,1016,2026-04-26,,Active,M1,10149
+10154,MB200154,Kunal Agarwal,Sales Officer,Retail Liabilities Sales,1016,2020-06-04,,Active,M1,10149
+10155,MB190155,Geeta Agarwal,Relationship Manager,Wealth & Priority Banking,1016,2019-06-26,,Active,M3,10149
+10156,MB210156,Amit Khan,Credit Officer,Retail Assets,1016,2021-12-25,,Active,M2,10149
+10157,MB190157,Pradeep Chatterjee,Relationship Manager,Wealth & Priority Banking,1016,2019-04-02,,Active,M2,10149
+10158,MB190158,Divya Iyer,Teller,Branch Operations,1016,2019-04-08,,Active,C1,10149
+10159,MB240159,Amit Verma,Sales Officer,Retail Liabilities Sales,1016,2024-10-07,,Active,M1,10149
+10160,MB200160,Siddharth Sandhu,Credit Officer,Retail Assets,1016,2020-12-21,2023-04-16,Resigned,M3,
+10161,MB200161,Dinesh Rao,Credit Officer,Retail Assets,1016,2020-09-02,2025-07-13,Resigned,M3,
+10162,MB110162,Arun Shetty,Branch Manager,Branch Banking,1017,2011-02-12,,Active,M4,10636
+10163,MB030163,Joseph Sharma,Operations Officer,Branch Operations,1017,2003-06-18,,Active,M2,10162
+10164,MB140164,Kavita Pandey,Teller,Branch Operations,1017,2014-09-20,,Active,C1,10162
+10165,MB110165,Prakash Gupta,Teller,Branch Operations,1017,2011-12-05,,Active,C1,10162
+10166,MB060166,Pallavi Verma,Personal Banker,Branch Banking,1017,2006-12-26,,Active,M1,10162
+10167,MB180167,Anjali Patel,Sales Officer,Retail Liabilities Sales,1017,2018-05-04,,Active,M1,10162
+10168,MB130168,Karthik Agarwal,Relationship Manager,Wealth & Priority Banking,1017,2013-06-12,,Active,M3,10162
+10169,MB250169,Tanvi Agarwal,Credit Officer,Retail Assets,1017,2025-04-15,,Active,M3,10162
+10170,MB050170,Karthik Mukherjee,Credit Officer,Retail Assets,1017,2005-01-21,2009-12-03,Resigned,M3,
+10171,MB180171,Anita Agarwal,Branch Manager,Branch Banking,1018,2018-08-13,,Active,M3,10636
+10172,MB210172,Pallavi Kulkarni,Operations Officer,Branch Operations,1018,2021-09-04,,Active,M2,10171
+10173,MB180173,Karthik Chavan,Teller,Branch Operations,1018,2018-10-03,,Active,C1,10171
+10174,MB160174,Gaurav Joshi,Teller,Branch Operations,1018,2016-05-07,,Active,C1,10171
+10175,MB160175,Sneha Gupta,Personal Banker,Branch Banking,1018,2016-09-05,,Active,M1,10171
+10176,MB230176,Abhishek Kumar,Sales Officer,Retail Liabilities Sales,1018,2023-09-18,,Active,M1,10171
+10177,MB190177,Faisal Khan,Relationship Manager,Wealth & Priority Banking,1018,2019-10-12,,Active,M3,10171
+10178,MB200178,Thomas Sharma,Credit Officer,Retail Assets,1018,2020-06-06,,Active,M3,10171
+10179,MB170179,Rajesh Joshi,Relationship Manager,Wealth & Priority Banking,1018,2017-09-27,,Active,M3,10171
+10180,MB180180,Suresh Pandey,Teller,Branch Operations,1018,2018-10-07,,Active,C1,10171
+10181,MB210181,Mahesh Patel,Sales Officer,Retail Liabilities Sales,1018,2021-06-06,,Active,M1,10171
+10182,MB150182,Deepa Malhotra,Personal Banker,Branch Banking,1018,2015-12-22,2022-05-08,Retired,M1,
+10183,MB180183,Sandeep Verma,Teller,Branch Operations,1018,2018-06-16,2025-02-13,Retired,C1,
+10184,MB180184,Farah Bhat,Branch Manager,Branch Banking,1019,2018-11-08,,Active,M4,10636
+10185,MB080185,Divya Khan,Operations Officer,Branch Operations,1019,2008-04-03,,Active,M2,10184
+10186,MB170186,Asha Sheikh,Teller,Branch Operations,1019,2017-04-30,,Active,C1,10184
+10187,MB050187,Gurpreet Tiwari,Teller,Branch Operations,1019,2005-03-01,,Active,C1,10184
+10188,MB140188,Farah Ghosh,Personal Banker,Branch Banking,1019,2014-08-17,,Active,M1,10184
+10189,MB170189,Anil Joshi,Sales Officer,Retail Liabilities Sales,1019,2017-09-29,,Active,M1,10184
+10190,MB180190,Faisal Shah,Relationship Manager,Wealth & Priority Banking,1019,2018-09-15,,Active,M2,10184
+10191,MB030191,Shalini Patel,Credit Officer,Retail Assets,1019,2003-11-24,,Active,M3,10184
+10192,MB170192,Usha Sandhu,Operations Officer,Branch Operations,1019,2017-09-30,2019-09-14,Resigned,M2,
+10193,MB190193,Gaurav Pandey,Branch Manager,Branch Banking,1020,2019-07-29,,Active,M4,10633
+10194,MB110194,Anita Choudhary,Operations Officer,Branch Operations,1020,2011-11-11,,Active,M2,10193
+10195,MB050195,Ajay Shetty,Teller,Branch Operations,1020,2005-04-14,,Active,C1,10193
+10196,MB260196,Karthik Khan,Teller,Branch Operations,1020,2026-07-03,,Active,C1,10193
+10197,MB240197,Rekha Chatterjee,Personal Banker,Branch Banking,1020,2024-01-02,,Active,M1,10193
+10198,MB190198,Mahesh Dsouza,Sales Officer,Retail Liabilities Sales,1020,2019-10-30,,Active,M1,10193
+10199,MB080199,Anita Gill,Relationship Manager,Wealth & Priority Banking,1020,2008-05-03,,Active,M2,10193
+10200,MB090200,Farah Bhat,Credit Officer,Retail Assets,1020,2009-06-17,,Active,M3,10193
+10201,MB060201,Kiran Deshpande,Relationship Manager,Wealth & Priority Banking,1020,2006-07-20,,Active,M3,10193
+10202,MB180202,Geeta Sheikh,Teller,Branch Operations,1020,2018-03-31,,Active,C1,10193
+10203,MB230203,Ramesh Patel,Sales Officer,Retail Liabilities Sales,1020,2023-03-24,,Active,M1,10193
+10204,MB230204,Shalini Kumar,Branch Manager,Branch Banking,1021,2023-10-04,,Active,M4,10637
+10205,MB210205,Ritu Sinha,Operations Officer,Branch Operations,1021,2021-10-12,,Active,M2,10204
+10206,MB230206,Shalini Tiwari,Teller,Branch Operations,1021,2023-04-23,,Active,C1,10204
+10207,MB260207,Gaurav Kumar,Teller,Branch Operations,1021,2026-03-09,,Active,C1,10204
+10208,MB240208,Arun Gupta,Personal Banker,Branch Banking,1021,2024-10-21,,Active,M1,10204
+10209,MB220209,Rohan Verma,Sales Officer,Retail Liabilities Sales,1021,2022-06-15,,Active,M1,10204
+10210,MB260210,Siddharth Sandhu,Relationship Manager,Wealth & Priority Banking,1021,2026-06-15,,Active,M3,10204
+10211,MB200211,Shalini Sheikh,Credit Officer,Retail Assets,1021,2020-12-19,,Active,M3,10204
+10212,MB200212,Srinivas Shetty,Relationship Manager,Wealth & Priority Banking,1021,2020-09-07,,Active,M3,10204
+10213,MB260213,Sangeeta Shah,Teller,Branch Operations,1021,2026-03-29,,Active,C1,10204
+10214,MB220214,Priya Saxena,Sales Officer,Retail Liabilities Sales,1021,2022-10-16,,Active,M1,10204
+10215,MB200215,Sunil Mukherjee,Operations Officer,Branch Operations,1021,2020-10-23,2022-11-24,Resigned,M2,
+10216,MB250216,Dinesh Malhotra,Branch Manager,Branch Banking,1022,2025-12-18,,Active,M4,10637
+10217,MB180217,Radhika Gill,Operations Officer,Branch Operations,1022,2018-09-25,,Active,M2,10216
+10218,MB180218,Lakshmi Ghosh,Teller,Branch Operations,1022,2018-10-20,,Active,C1,10216
+10219,MB190219,Mary Choudhary,Teller,Branch Operations,1022,2019-03-10,,Active,C1,10216
+10220,MB210220,Swati Sharma,Personal Banker,Branch Banking,1022,2021-05-16,,Active,M1,10216
+10221,MB250221,Arjun Pillai,Sales Officer,Retail Liabilities Sales,1022,2025-11-28,,Active,M1,10216
+10222,MB210222,Sanjay Mishra,Relationship Manager,Wealth & Priority Banking,1022,2021-01-28,,Active,M3,10216
+10223,MB210223,Tanvi Bhat,Credit Officer,Retail Assets,1022,2021-09-09,,Active,M3,10216
+10224,MB250224,Mahesh Kapoor,Relationship Manager,Wealth & Priority Banking,1022,2025-06-30,,Active,M3,10216
+10225,MB230225,Priya Pandey,Teller,Branch Operations,1022,2023-08-20,,Active,C1,10216
+10226,MB250226,Ajay Shah,Sales Officer,Retail Liabilities Sales,1022,2025-09-04,,Active,M1,10216
+10227,MB190227,Geeta Gupta,Branch Manager,Branch Banking,1023,2019-01-05,,Active,M4,10634
+10228,MB210228,Prakash Das,Operations Officer,Branch Operations,1023,2021-06-04,,Active,M2,10227
+10229,MB220229,Divya Chatterjee,Teller,Branch Operations,1023,2022-05-25,,Active,C1,10227
+10230,MB090230,Harleen Singh,Teller,Branch Operations,1023,2009-08-11,,Active,C1,10227
+10231,MB260231,Suresh Mishra,Personal Banker,Branch Banking,1023,2026-01-28,,Active,M1,10227
+10232,MB160232,Mohit Gupta,Sales Officer,Retail Liabilities Sales,1023,2016-04-21,,Active,M1,10227
+10233,MB140233,Mohit Fernandes,Relationship Manager,Wealth & Priority Banking,1023,2014-04-02,,Active,M2,10227
+10234,MB090234,Venkatesh Agarwal,Credit Officer,Retail Assets,1023,2009-11-24,,Active,M3,10227
+10235,MB190235,Suresh Kulkarni,Branch Manager,Branch Banking,1024,2019-11-28,,Active,M4,10637
+10236,MB200236,Abhishek Saxena,Operations Officer,Branch Operations,1024,2020-10-17,,Active,M2,10235
+10237,MB250237,Sunil Yadav,Teller,Branch Operations,1024,2025-06-26,,Active,C1,10235
+10238,MB200238,Vikram Chatterjee,Teller,Branch Operations,1024,2020-10-27,,Active,C1,10235
+10239,MB200239,Neha Kumar,Personal Banker,Branch Banking,1024,2020-03-02,,Active,M1,10235
+10240,MB230240,Suresh Gill,Sales Officer,Retail Liabilities Sales,1024,2023-05-16,,Active,M1,10235
+10241,MB250241,Roshni Naidu,Relationship Manager,Wealth & Priority Banking,1024,2025-05-01,,Active,M3,10235
+10242,MB200242,Sanjay Sheikh,Credit Officer,Retail Assets,1024,2020-02-04,,Active,M2,10235
+10243,MB200243,Joseph Verma,Teller,Branch Operations,1024,2020-09-01,2022-01-10,Resigned,C1,
+10244,MB170244,Shreya Sandhu,Personal Banker,Branch Banking,1024,2017-06-25,2021-02-19,Resigned,M1,
+10245,MB020245,Nitin Naidu,Branch Manager,Branch Banking,1025,2002-11-09,,Active,M3,10633
+10246,MB050246,Faisal Joshi,Operations Officer,Branch Operations,1025,2005-01-06,,Active,M2,10245
+10247,MB210247,Pooja Jain,Teller,Branch Operations,1025,2021-10-18,,Active,C1,10245
+10248,MB170248,Vikram Saxena,Teller,Branch Operations,1025,2017-08-27,,Active,C1,10245
+10249,MB130249,Karthik Sharma,Personal Banker,Branch Banking,1025,2013-01-19,,Active,M1,10245
+10250,MB130250,Deepak Shah,Sales Officer,Retail Liabilities Sales,1025,2013-09-15,,Active,M1,10245
+10251,MB250251,Joseph Kulkarni,Relationship Manager,Wealth & Priority Banking,1025,2025-09-14,,Active,M2,10245
+10252,MB200252,Rahul Pillai,Credit Officer,Retail Assets,1025,2020-08-25,,Active,M3,10245
+10253,MB130253,Sanjay Tiwari,Relationship Manager,Wealth & Priority Banking,1025,2013-04-24,,Active,M2,10245
+10254,MB100254,Deepak Chatterjee,Teller,Branch Operations,1025,2010-09-20,,Active,C1,10245
+10255,MB140255,Lakshmi Fernandes,Sales Officer,Retail Liabilities Sales,1025,2014-05-19,,Active,M1,10245
+10256,MB180256,Deepa Das,Personal Banker,Branch Banking,1025,2018-03-28,2021-12-30,Terminated,M1,
+10257,MB140257,Naveen Bhat,Personal Banker,Branch Banking,1025,2014-01-21,2015-11-03,Resigned,M1,
+10258,MB190258,Naveen Deshpande,Branch Manager,Branch Banking,1026,2019-10-09,,Active,M3,10636
+10259,MB180259,Suresh Reddy,Operations Officer,Branch Operations,1026,2018-01-30,,Active,M2,10258
+10260,MB160260,Aishwarya Ghosh,Teller,Branch Operations,1026,2016-06-27,,Active,C1,10258
+10261,MB260261,Farah Chavan,Teller,Branch Operations,1026,2026-03-13,,Active,C1,10258
+10262,MB180262,Ritu Singh,Personal Banker,Branch Banking,1026,2018-03-01,,Active,M1,10258
+10263,MB230263,Sanjay Kumar,Sales Officer,Retail Liabilities Sales,1026,2023-03-20,,Active,M1,10258
+10264,MB260264,Ritu Malhotra,Relationship Manager,Wealth & Priority Banking,1026,2026-02-08,,Active,M2,10258
+10265,MB200265,Pooja Shah,Credit Officer,Retail Assets,1026,2020-01-23,,Active,M3,10258
+10266,MB180266,Ashok Sinha,Teller,Branch Operations,1026,2018-10-10,2022-05-19,Resigned,C1,
+10267,MB160267,Anil Kumar,Credit Officer,Retail Assets,1026,2016-03-29,2024-06-21,Terminated,M3,
+10268,MB100268,Rahul Joshi,Branch Manager,Branch Banking,1027,2010-01-01,,Active,M3,10637
+10269,MB140269,Sandeep Gupta,Operations Officer,Branch Operations,1027,2014-07-06,,Active,M2,10268
+10270,MB200270,Dinesh Shetty,Teller,Branch Operations,1027,2020-08-08,,Active,C1,10268
+10271,MB230271,Anil Deshpande,Teller,Branch Operations,1027,2023-01-02,,Active,C1,10268
+10272,MB170272,Sandeep Agarwal,Personal Banker,Branch Banking,1027,2017-07-31,,Active,M1,10268
+10273,MB170273,Usha Iyer,Sales Officer,Retail Liabilities Sales,1027,2017-09-18,,Active,M1,10268
+10274,MB090274,Lakshmi Mehta,Relationship Manager,Wealth & Priority Banking,1027,2009-10-12,,Active,M3,10268
+10275,MB190275,Amit Patil,Credit Officer,Retail Assets,1027,2019-02-08,,Active,M3,10268
+10276,MB050276,Komal Verma,Relationship Manager,Wealth & Priority Banking,1027,2005-04-20,,Active,M3,10268
+10277,MB010277,Imran Singh,Teller,Branch Operations,1027,2001-08-03,,Active,C1,10268
+10278,MB250278,Geeta Saxena,Sales Officer,Retail Liabilities Sales,1027,2025-05-08,,Active,M1,10268
+10279,MB150279,Deepa Rao,Personal Banker,Branch Banking,1027,2015-09-11,2021-03-25,Resigned,M1,
+10280,MB160280,Nitin Bhat,Branch Manager,Branch Banking,1028,2016-06-13,,Active,M4,10634
+10281,MB200281,Rahul Gill,Operations Officer,Branch Operations,1028,2020-01-03,,Active,M2,10280
+10282,MB180282,Rajesh Pandey,Teller,Branch Operations,1028,2018-05-15,,Active,C1,10280
+10283,MB080283,Ritu Gill,Teller,Branch Operations,1028,2008-10-13,,Active,C1,10280
+10284,MB100284,Vivek Naidu,Personal Banker,Branch Banking,1028,2010-01-17,,Active,M1,10280
+10285,MB060285,Kunal Joshi,Sales Officer,Retail Liabilities Sales,1028,2006-11-10,,Active,M1,10280
+10286,MB190286,Meera Chatterjee,Relationship Manager,Wealth & Priority Banking,1028,2019-06-19,,Active,M3,10280
+10287,MB090287,Arun Malhotra,Credit Officer,Retail Assets,1028,2009-12-18,,Active,M3,10280
+10288,MB170288,Suresh Choudhary,Relationship Manager,Wealth & Priority Banking,1028,2017-06-20,,Active,M3,10280
+10289,MB230289,Mahesh Yadav,Teller,Branch Operations,1028,2023-05-17,,Active,C1,10280
+10290,MB230290,Dinesh Naidu,Sales Officer,Retail Liabilities Sales,1028,2023-12-30,,Active,M1,10280
+10291,MB220291,Harpreet Khan,Branch Manager,Branch Banking,1029,2022-10-14,,Active,M3,10637
+10292,MB220292,Shalini Reddy,Operations Officer,Branch Operations,1029,2022-11-05,,Active,M2,10291
+10293,MB210293,Roshni Bhat,Teller,Branch Operations,1029,2021-07-06,,Active,C1,10291
+10294,MB210294,Thomas Naidu,Teller,Branch Operations,1029,2021-08-19,,Active,C1,10291
+10295,MB230295,Sachin Das,Personal Banker,Branch Banking,1029,2023-05-19,,Active,M1,10291
+10296,MB210296,Faisal Banerjee,Sales Officer,Retail Liabilities Sales,1029,2021-08-13,,Active,M1,10291
+10297,MB240297,Geeta Mukherjee,Relationship Manager,Wealth & Priority Banking,1029,2024-01-07,,Active,M2,10291
+10298,MB220298,Shreya Khan,Credit Officer,Retail Assets,1029,2022-08-19,,Active,M2,10291
+10299,MB230299,Mohit Sharma,Relationship Manager,Wealth & Priority Banking,1029,2023-11-12,,Active,M2,10291
+10300,MB200300,Venkatesh Banerjee,Teller,Branch Operations,1029,2020-03-29,,Active,C1,10291
+10301,MB260301,Dinesh Chatterjee,Sales Officer,Retail Liabilities Sales,1029,2026-07-11,,Active,M1,10291
+10302,MB180302,Ramesh Verma,Teller,Branch Operations,1029,2018-10-20,2021-08-07,Terminated,C1,
+10303,MB050303,Ramesh Deshpande,Branch Manager,Branch Banking,1030,2005-03-16,,Active,M4,10636
+10304,MB210304,Mahesh Saxena,Operations Officer,Branch Operations,1030,2021-04-06,,Active,M2,10303
+10305,MB220305,Shalini Dsouza,Teller,Branch Operations,1030,2022-05-12,,Active,C1,10303
+10306,MB070306,Imran Verma,Teller,Branch Operations,1030,2007-03-27,,Active,C1,10303
+10307,MB150307,Siddharth Patel,Personal Banker,Branch Banking,1030,2015-06-01,,Active,M1,10303
+10308,MB130308,Ajay Rao,Sales Officer,Retail Liabilities Sales,1030,2013-12-28,,Active,M1,10303
+10309,MB080309,Anil Jain,Relationship Manager,Wealth & Priority Banking,1030,2008-06-27,,Active,M3,10303
+10310,MB130310,Harpreet Khan,Credit Officer,Retail Assets,1030,2013-03-19,,Active,M3,10303
+10311,MB200311,Joseph Pillai,Sales Officer,Retail Liabilities Sales,1030,2020-06-22,2024-09-11,Resigned,M1,
+10312,MB050312,Suresh Verma,Operations Officer,Branch Operations,1030,2005-09-27,2013-10-18,Resigned,M2,
+10313,MB240313,Kavita Choudhary,Branch Manager,Branch Banking,1031,2024-06-21,,Active,M4,10637
+10314,MB130314,Pradeep Khan,Operations Officer,Branch Operations,1031,2013-08-08,,Active,M2,10313
+10315,MB200315,Rajesh Hegde,Teller,Branch Operations,1031,2020-06-06,,Active,C1,10313
+10316,MB230316,Gurpreet Hegde,Teller,Branch Operations,1031,2023-01-18,,Active,C1,10313
+10317,MB120317,Manoj Verma,Personal Banker,Branch Banking,1031,2012-02-08,,Active,M1,10313
+10318,MB050318,Naveen Tiwari,Sales Officer,Retail Liabilities Sales,1031,2005-01-10,,Active,M1,10313
+10319,MB070319,Tanvi Deshpande,Relationship Manager,Wealth & Priority Banking,1031,2007-01-18,,Active,M3,10313
+10320,MB030320,Faisal Dsouza,Credit Officer,Retail Assets,1031,2003-02-18,,Active,M2,10313
+10321,MB010321,Pooja Mehta,Credit Officer,Retail Assets,1031,2001-02-21,2003-02-12,Resigned,M3,
+10322,MB100322,Vivek Das,Sales Officer,Retail Liabilities Sales,1031,2010-05-23,2018-05-27,Retired,M1,
+10323,MB180323,Joseph Pillai,Branch Manager,Branch Banking,1032,2018-12-19,,Active,M3,10637
+10324,MB140324,Nitin Rao,Operations Officer,Branch Operations,1032,2014-06-09,,Active,M2,10323
+10325,MB020325,Priya Pillai,Teller,Branch Operations,1032,2002-07-26,,Active,C1,10323
+10326,MB190326,Radhika Jain,Teller,Branch Operations,1032,2019-05-10,,Active,C1,10323
+10327,MB090327,Ritu Kulkarni,Personal Banker,Branch Banking,1032,2009-09-02,,Active,M1,10323
+10328,MB070328,Harpreet Sheikh,Sales Officer,Retail Liabilities Sales,1032,2007-11-02,,Active,M1,10323
+10329,MB110329,Madhuri Shah,Relationship Manager,Wealth & Priority Banking,1032,2011-06-09,,Active,M2,10323
+10330,MB130330,Sunil Patil,Credit Officer,Retail Assets,1032,2013-12-21,,Active,M2,10323
+10331,MB040331,Venkatesh Khan,Relationship Manager,Wealth & Priority Banking,1032,2004-05-29,,Active,M2,10323
+10332,MB160332,Arun Das,Teller,Branch Operations,1032,2016-03-28,,Active,C1,10323
+10333,MB060333,Pallavi Sandhu,Sales Officer,Retail Liabilities Sales,1032,2006-10-25,,Active,M1,10323
+10334,MB040334,Dinesh Verma,Branch Manager,Branch Banking,1033,2004-03-10,,Active,M4,10633
+10335,MB250335,Priya Kumar,Operations Officer,Branch Operations,1033,2025-12-17,,Active,M2,10334
+10336,MB170336,Tanvi Verma,Teller,Branch Operations,1033,2017-02-26,,Active,C1,10334
+10337,MB240337,Pradeep Joshi,Teller,Branch Operations,1033,2024-05-04,,Active,C1,10334
+10338,MB160338,Meera Saxena,Personal Banker,Branch Banking,1033,2016-03-03,,Active,M1,10334
+10339,MB170339,Arjun Fernandes,Sales Officer,Retail Liabilities Sales,1033,2017-08-13,,Active,M1,10334
+10340,MB200340,Siddharth Reddy,Relationship Manager,Wealth & Priority Banking,1033,2020-01-29,,Active,M2,10334
+10341,MB120341,Nandini Rao,Credit Officer,Retail Assets,1033,2012-04-03,,Active,M3,10334
+10342,MB140342,Harleen Shah,Relationship Manager,Wealth & Priority Banking,1033,2014-12-16,,Active,M2,10334
+10343,MB140343,Harish Tiwari,Teller,Branch Operations,1033,2014-01-31,,Active,C1,10334
+10344,MB260344,Arun Naidu,Sales Officer,Retail Liabilities Sales,1033,2026-03-14,,Active,M1,10334
+10345,MB110345,Harish Gill,Teller,Branch Operations,1033,2011-05-27,2017-02-02,Resigned,C1,
+10346,MB120346,Pallavi Rao,Operations Officer,Branch Operations,1033,2012-11-06,2016-08-23,Terminated,M2,
+10347,MB990347,Sneha Deshpande,Branch Manager,Branch Banking,1034,1999-12-03,,Active,M3,10634
+10348,MB170348,Harish Reddy,Operations Officer,Branch Operations,1034,2017-01-07,,Active,M2,10347
+10349,MB160349,Rajesh Shetty,Teller,Branch Operations,1034,2016-03-30,,Active,C1,10347
+10350,MB180350,Ramesh Kumar,Teller,Branch Operations,1034,2018-06-08,,Active,C1,10347
+10351,MB100351,Radhika Nair,Personal Banker,Branch Banking,1034,2010-08-12,,Active,M1,10347
+10352,MB220352,Srinivas Menon,Sales Officer,Retail Liabilities Sales,1034,2022-01-24,,Active,M1,10347
+10353,MB070353,Vivek Chatterjee,Relationship Manager,Wealth & Priority Banking,1034,2007-09-02,,Active,M3,10347
+10354,MB210354,Gurpreet Mukherjee,Credit Officer,Retail Assets,1034,2021-07-30,,Active,M3,10347
+10355,MB090355,Lakshmi Kumar,Relationship Manager,Wealth & Priority Banking,1034,2009-11-09,,Active,M2,10347
+10356,MB070356,Prakash Shah,Teller,Branch Operations,1034,2007-02-08,,Active,C1,10347
+10357,MB250357,Joseph Das,Sales Officer,Retail Liabilities Sales,1034,2025-03-25,,Active,M1,10347
+10358,MB190358,Roshni Tiwari,Branch Manager,Branch Banking,1035,2019-03-10,,Active,M4,10637
+10359,MB230359,Arun Chatterjee,Operations Officer,Branch Operations,1035,2023-12-26,,Active,M2,10358
+10360,MB130360,Simran Singh,Teller,Branch Operations,1035,2013-09-06,,Active,C1,10358
+10361,MB040361,Swati Malhotra,Teller,Branch Operations,1035,2004-10-01,,Active,C1,10358
+10362,MB030362,Asha Reddy,Personal Banker,Branch Banking,1035,2003-11-16,,Active,M1,10358
+10363,MB050363,Tanvi Banerjee,Sales Officer,Retail Liabilities Sales,1035,2005-01-24,,Active,M1,10358
+10364,MB140364,Mary Shah,Relationship Manager,Wealth & Priority Banking,1035,2014-04-01,,Active,M2,10358
+10365,MB090365,Bhavna Shah,Credit Officer,Retail Assets,1035,2009-03-05,,Active,M3,10358
+10366,MB120366,Geeta Ghosh,Relationship Manager,Wealth & Priority Banking,1035,2012-12-28,,Active,M2,10358
+10367,MB200367,Arjun Shetty,Teller,Branch Operations,1035,2020-02-15,,Active,C1,10358
+10368,MB160368,Joseph Saxena,Sales Officer,Retail Liabilities Sales,1035,2016-01-24,,Active,M1,10358
+10369,MB220369,Tanvi Patel,Branch Manager,Branch Banking,1036,2022-03-25,,Active,M3,10636
+10370,MB240370,Rekha Shah,Operations Officer,Branch Operations,1036,2024-10-22,,Active,M2,10369
+10371,MB980371,Harpreet Mehta,Teller,Branch Operations,1036,1998-10-01,,Active,C1,10369
+10372,MB220372,Naveen Joshi,Teller,Branch Operations,1036,2022-07-13,,Active,C1,10369
+10373,MB050373,Prakash Sheikh,Personal Banker,Branch Banking,1036,2005-07-18,,Active,M1,10369
+10374,MB110374,Sachin Sinha,Sales Officer,Retail Liabilities Sales,1036,2011-08-14,,Active,M1,10369
+10375,MB020375,Geeta Sharma,Relationship Manager,Wealth & Priority Banking,1036,2002-10-02,,Active,M3,10369
+10376,MB090376,Neha Deshpande,Credit Officer,Retail Assets,1036,2009-05-16,,Active,M3,10369
+10377,MB240377,Harish Gupta,Branch Manager,Branch Banking,1037,2024-08-01,,Active,M3,10633
+10378,MB080378,Kiran Ghosh,Operations Officer,Branch Operations,1037,2008-06-10,,Active,M2,10377
+10379,MB220379,Mohit Chavan,Teller,Branch Operations,1037,2022-12-27,,Active,C1,10377
+10380,MB110380,Abhishek Reddy,Teller,Branch Operations,1037,2011-05-25,,Active,C1,10377
+10381,MB190381,Pallavi Yadav,Personal Banker,Branch Banking,1037,2019-05-17,,Active,M1,10377
+10382,MB100382,Priya Singh,Sales Officer,Retail Liabilities Sales,1037,2010-11-17,,Active,M1,10377
+10383,MB230383,Ashok Gupta,Relationship Manager,Wealth & Priority Banking,1037,2023-01-22,,Active,M3,10377
+10384,MB080384,Harpreet Kulkarni,Credit Officer,Retail Assets,1037,2008-03-03,,Active,M2,10377
+10385,MB190385,Nitin Chatterjee,Branch Manager,Branch Banking,1038,2019-10-31,,Active,M4,10634
+10386,MB220386,Vivek Singh,Operations Officer,Branch Operations,1038,2022-12-31,,Active,M2,10385
+10387,MB210387,Suresh Sinha,Teller,Branch Operations,1038,2021-10-13,,Active,C1,10385
+10388,MB250388,Rekha Patel,Teller,Branch Operations,1038,2025-08-04,,Active,C1,10385
+10389,MB230389,Swati Sharma,Personal Banker,Branch Banking,1038,2023-01-01,,Active,M1,10385
+10390,MB230390,Geeta Tiwari,Sales Officer,Retail Liabilities Sales,1038,2023-01-08,,Active,M1,10385
+10391,MB200391,Ramesh Choudhary,Relationship Manager,Wealth & Priority Banking,1038,2020-10-22,,Active,M3,10385
+10392,MB250392,Ramesh Mishra,Credit Officer,Retail Assets,1038,2025-07-13,,Active,M2,10385
+10393,MB260393,Priya Sandhu,Relationship Manager,Wealth & Priority Banking,1038,2026-01-10,,Active,M2,10385
+10394,MB200394,Farah Das,Teller,Branch Operations,1038,2020-10-16,,Active,C1,10385
+10395,MB230395,Manoj Reddy,Sales Officer,Retail Liabilities Sales,1038,2023-11-23,,Active,M1,10385
+10396,MB200396,Farah Rao,Personal Banker,Branch Banking,1038,2020-12-08,2023-11-22,Resigned,M1,
+10397,MB200397,Lakshmi Kulkarni,Operations Officer,Branch Operations,1038,2020-03-16,2023-04-13,Retired,M2,
+10398,MB210398,Prakash Verma,Branch Manager,Branch Banking,1039,2021-10-17,,Active,M4,10633
+10399,MB160399,Pradeep Agarwal,Operations Officer,Branch Operations,1039,2016-12-16,,Active,M2,10398
+10400,MB170400,Manisha Patil,Teller,Branch Operations,1039,2017-12-18,,Active,C1,10398
+10401,MB260401,Venkatesh Singh,Teller,Branch Operations,1039,2026-06-17,,Active,C1,10398
+10402,MB170402,Gurpreet Singh,Personal Banker,Branch Banking,1039,2017-12-21,,Active,M1,10398
+10403,MB220403,Meera Nair,Sales Officer,Retail Liabilities Sales,1039,2022-03-13,,Active,M1,10398
+10404,MB190404,Asha Bhat,Relationship Manager,Wealth & Priority Banking,1039,2019-05-26,,Active,M3,10398
+10405,MB170405,Gurpreet Bhat,Credit Officer,Retail Assets,1039,2017-04-20,,Active,M2,10398
+10406,MB240406,Pallavi Patel,Relationship Manager,Wealth & Priority Banking,1039,2024-10-20,,Active,M3,10398
+10407,MB150407,Imran Chavan,Teller,Branch Operations,1039,2015-11-05,,Active,C1,10398
+10408,MB200408,Gaurav Deshpande,Sales Officer,Retail Liabilities Sales,1039,2020-09-23,,Active,M1,10398
+10409,MB200409,Kavita Fernandes,Operations Officer,Branch Operations,1039,2020-01-25,2021-09-23,Resigned,M2,
+10410,MB160410,Kavita Verma,Teller,Branch Operations,1039,2016-09-08,2022-03-02,Retired,C1,
+10411,MB150411,Sangeeta Mukherjee,Branch Manager,Branch Banking,1040,2015-07-17,,Active,M3,10637
+10412,MB130412,Gurpreet Saxena,Operations Officer,Branch Operations,1040,2013-05-22,,Active,M2,10411
+10413,MB170413,Sachin Das,Teller,Branch Operations,1040,2017-02-09,,Active,C1,10411
+10414,MB190414,Mohit Naidu,Teller,Branch Operations,1040,2019-07-05,,Active,C1,10411
+10415,MB170415,Ayesha Deshpande,Personal Banker,Branch Banking,1040,2017-01-28,,Active,M1,10411
+10416,MB140416,Naveen Gill,Sales Officer,Retail Liabilities Sales,1040,2014-12-01,,Active,M1,10411
+10417,MB190417,Gurpreet Iyer,Relationship Manager,Wealth & Priority Banking,1040,2019-07-30,,Active,M3,10411
+10418,MB100418,Roshni Menon,Credit Officer,Retail Assets,1040,2010-11-07,,Active,M3,10411
+10419,MB060419,Manoj Kulkarni,Relationship Manager,Wealth & Priority Banking,1040,2006-10-18,,Active,M3,10411
+10420,MB150420,Gurpreet Pandey,Teller,Branch Operations,1040,2015-09-22,,Active,C1,10411
+10421,MB240421,Dinesh Bhat,Sales Officer,Retail Liabilities Sales,1040,2024-03-12,,Active,M1,10411
+10422,MB130422,Ashok Patil,Personal Banker,Branch Banking,1040,2013-10-21,2024-04-27,Resigned,M1,
+10423,MB240423,Harleen Mukherjee,Branch Manager,Branch Banking,1041,2024-10-16,,Active,M4,10636
+10424,MB160424,Nandini Banerjee,Operations Officer,Branch Operations,1041,2016-03-01,,Active,M2,10423
+10425,MB190425,Ayesha Patel,Teller,Branch Operations,1041,2019-07-18,,Active,C1,10423
+10426,MB180426,Harish Patel,Teller,Branch Operations,1041,2018-11-18,,Active,C1,10423
+10427,MB180427,Ramesh Dsouza,Personal Banker,Branch Banking,1041,2018-10-07,,Active,M1,10423
+10428,MB180428,Rajesh Choudhary,Sales Officer,Retail Liabilities Sales,1041,2018-08-26,,Active,M1,10423
+10429,MB200429,Arun Gill,Relationship Manager,Wealth & Priority Banking,1041,2020-09-16,,Active,M2,10423
+10430,MB220430,Kunal Dsouza,Credit Officer,Retail Assets,1041,2022-07-02,,Active,M3,10423
+10431,MB190431,Radhika Reddy,Credit Officer,Retail Assets,1041,2019-08-17,2022-03-11,Terminated,M2,
+10432,MB190432,Roshni Deshpande,Branch Manager,Branch Banking,1042,2019-03-20,,Active,M4,10633
+10433,MB150433,Mary Bhat,Operations Officer,Branch Operations,1042,2015-10-05,,Active,M2,10432
+10434,MB140434,Simran Chavan,Teller,Branch Operations,1042,2014-07-08,,Active,C1,10432
+10435,MB210435,Sanjay Dsouza,Teller,Branch Operations,1042,2021-07-22,,Active,C1,10432
+10436,MB190436,Anil Sandhu,Personal Banker,Branch Banking,1042,2019-01-27,,Active,M1,10432
+10437,MB120437,Manoj Menon,Sales Officer,Retail Liabilities Sales,1042,2012-05-12,,Active,M1,10432
+10438,MB190438,Ishita Rao,Relationship Manager,Wealth & Priority Banking,1042,2019-05-13,,Active,M2,10432
+10439,MB250439,Bhavna Tiwari,Credit Officer,Retail Assets,1042,2025-05-27,,Active,M3,10432
+10440,MB160440,Geeta Yadav,Relationship Manager,Wealth & Priority Banking,1042,2016-09-25,,Active,M3,10432
+10441,MB210441,Dinesh Sandhu,Teller,Branch Operations,1042,2021-08-09,,Active,C1,10432
+10442,MB250442,Amit Pandey,Sales Officer,Retail Liabilities Sales,1042,2025-12-27,,Active,M1,10432
+10443,MB160443,Usha Yadav,Personal Banker,Branch Banking,1042,2016-11-06,2020-05-27,Retired,M1,
+10444,MB180444,Ritu Choudhary,Operations Officer,Branch Operations,1042,2018-09-07,2022-08-21,Resigned,M2,
+10445,MB180445,Ishita Nair,Operations Officer,Branch Operations,1043,2018-06-01,,Active,M2,10634
+10446,MB130446,Harpreet Mukherjee,Teller,Branch Operations,1043,2013-08-29,,Active,C1,10634
+10447,MB130447,Bhavna Pillai,Personal Banker,Branch Banking,1043,2013-05-26,2016-04-28,Retired,M1,
+10448,MB070448,Pooja Rao,Branch Manager,Branch Banking,1044,2007-04-04,,Active,M4,10636
+10449,MB020449,Anita Sinha,Operations Officer,Branch Operations,1044,2002-10-25,,Active,M2,10448
+10450,MB060450,Dinesh Menon,Teller,Branch Operations,1044,2006-11-02,,Active,C1,10448
+10451,MB220451,Ajay Gill,Teller,Branch Operations,1044,2022-06-06,,Active,C1,10448
+10452,MB120452,Shreya Rao,Personal Banker,Branch Banking,1044,2012-05-12,,Active,M1,10448
+10453,MB050453,Anita Nair,Sales Officer,Retail Liabilities Sales,1044,2005-07-12,,Active,M1,10448
+10454,MB210454,Madhuri Kapoor,Relationship Manager,Wealth & Priority Banking,1044,2021-08-27,,Active,M3,10448
+10455,MB180455,Faisal Sandhu,Credit Officer,Retail Assets,1044,2018-09-11,,Active,M3,10448
+10456,MB190456,Abhishek Pandey,Relationship Manager,Wealth & Priority Banking,1044,2019-10-03,,Active,M2,10448
+10457,MB080457,Vivek Iyer,Teller,Branch Operations,1044,2008-06-24,,Active,C1,10448
+10458,MB170458,Harleen Pillai,Sales Officer,Retail Liabilities Sales,1044,2017-05-29,,Active,M1,10448
+10459,MB080459,Sunita Bhat,Credit Officer,Retail Assets,1044,2008-11-06,2013-07-25,Resigned,M2,
+10460,MB120460,Ritu Sharma,Branch Manager,Branch Banking,1045,2012-10-26,,Active,M3,10633
+10461,MB040461,Sachin Choudhary,Operations Officer,Branch Operations,1045,2004-03-09,,Active,M2,10460
+10462,MB150462,Ashok Fernandes,Teller,Branch Operations,1045,2015-09-10,,Active,C1,10460
+10463,MB250463,Nitin Reddy,Teller,Branch Operations,1045,2025-10-17,,Active,C1,10460
+10464,MB110464,Nandini Banerjee,Personal Banker,Branch Banking,1045,2011-03-05,,Active,M1,10460
+10465,MB150465,Deepak Yadav,Sales Officer,Retail Liabilities Sales,1045,2015-12-16,,Active,M1,10460
+10466,MB050466,Kunal Patil,Relationship Manager,Wealth & Priority Banking,1045,2005-04-18,,Active,M3,10460
+10467,MB200467,Ayesha Saxena,Credit Officer,Retail Assets,1045,2020-09-22,,Active,M3,10460
+10468,MB070468,Shalini Chatterjee,Relationship Manager,Wealth & Priority Banking,1045,2007-08-03,,Active,M3,10460
+10469,MB170469,Shalini Reddy,Teller,Branch Operations,1045,2017-12-02,,Active,C1,10460
+10470,MB190470,Arjun Reddy,Sales Officer,Retail Liabilities Sales,1045,2019-02-09,,Active,M1,10460
+10471,MB040471,Farah Kumar,Credit Officer,Retail Assets,1045,2004-10-05,2008-04-13,Resigned,M2,
+10472,MB140472,Sneha Ghosh,Branch Manager,Branch Banking,1046,2014-04-03,,Active,M4,10637
+10473,MB120473,Amit Banerjee,Operations Officer,Branch Operations,1046,2012-04-22,,Active,M2,10472
+10474,MB040474,Ramesh Tiwari,Teller,Branch Operations,1046,2004-10-01,,Active,C1,10472
+10475,MB250475,Harpreet Patel,Teller,Branch Operations,1046,2025-12-05,,Active,C1,10472
+10476,MB180476,Pradeep Yadav,Personal Banker,Branch Banking,1046,2018-09-24,,Active,M1,10472
+10477,MB100477,Arjun Hegde,Sales Officer,Retail Liabilities Sales,1046,2010-11-17,,Active,M1,10472
+10478,MB050478,Faisal Joshi,Relationship Manager,Wealth & Priority Banking,1046,2005-02-10,,Active,M3,10472
+10479,MB130479,Nitin Shah,Credit Officer,Retail Assets,1046,2013-07-30,,Active,M2,10472
+10480,MB260480,Priya Mishra,Relationship Manager,Wealth & Priority Banking,1046,2026-05-04,,Active,M3,10472
+10481,MB230481,Thomas Mishra,Teller,Branch Operations,1046,2023-02-02,,Active,C1,10472
+10482,MB110482,Rahul Shah,Sales Officer,Retail Liabilities Sales,1046,2011-03-11,,Active,M1,10472
+10483,MB040483,Neha Deshpande,Sales Officer,Retail Liabilities Sales,1046,2004-02-15,2008-12-17,Resigned,M1,
+10484,MB210484,Geeta Bhat,Branch Manager,Branch Banking,1047,2021-11-25,,Active,M4,10636
+10485,MB200485,Sachin Banerjee,Operations Officer,Branch Operations,1047,2020-08-22,,Active,M2,10484
+10486,MB210486,Nitin Dsouza,Teller,Branch Operations,1047,2021-06-27,,Active,C1,10484
+10487,MB260487,Sunil Chatterjee,Teller,Branch Operations,1047,2026-02-21,,Active,C1,10484
+10488,MB240488,Thomas Kulkarni,Personal Banker,Branch Banking,1047,2024-12-04,,Active,M1,10484
+10489,MB130489,Rahul Sinha,Sales Officer,Retail Liabilities Sales,1047,2013-11-02,,Active,M1,10484
+10490,MB230490,Gaurav Sharma,Relationship Manager,Corporate Banking,1047,2023-01-17,,Active,M2,10484
+10491,MB240491,Geeta Saxena,Credit Officer,Retail Assets,1047,2024-09-19,,Active,M3,10484
+10492,MB180492,Priya Patil,Relationship Manager,Corporate Banking,1047,2018-12-30,,Active,M2,10484
+10493,MB210493,Naveen Jain,Teller,Branch Operations,1047,2021-08-10,,Active,C1,10484
+10494,MB250494,Sangeeta Nair,Sales Officer,Retail Liabilities Sales,1047,2025-08-24,,Active,M1,10484
+10495,MB220495,Ashok Naidu,Branch Manager,Branch Banking,1048,2022-12-28,,Active,M3,10637
+10496,MB220496,Vivek Chavan,Operations Officer,Branch Operations,1048,2022-08-13,,Active,M2,10495
+10497,MB180497,Mahesh Joshi,Teller,Branch Operations,1048,2018-04-19,,Active,C1,10495
+10498,MB200498,Geeta Kulkarni,Teller,Branch Operations,1048,2020-11-28,,Active,C1,10495
+10499,MB250499,Kunal Dsouza,Personal Banker,Branch Banking,1048,2025-08-02,,Active,M1,10495
+10500,MB220500,Kunal Iyer,Sales Officer,Retail Liabilities Sales,1048,2022-03-12,,Active,M1,10495
+10501,MB180501,Vikram Patel,Relationship Manager,Wealth & Priority Banking,1048,2018-08-16,,Active,M3,10495
+10502,MB200502,Padma Menon,Credit Officer,Retail Assets,1048,2020-02-26,,Active,M2,10495
+10503,MB190503,Manisha Shetty,Relationship Manager,Wealth & Priority Banking,1048,2019-11-19,,Active,M2,10495
+10504,MB200504,Ayesha Das,Teller,Branch Operations,1048,2020-12-23,,Active,C1,10495
+10505,MB210505,Prakash Ghosh,Sales Officer,Retail Liabilities Sales,1048,2021-06-01,,Active,M1,10495
+10506,MB170506,Rajesh Gupta,Personal Banker,Branch Banking,1048,2017-11-22,2020-01-16,Terminated,M1,
+10507,MB070507,Shreya Bhat,Branch Manager,Branch Banking,1049,2007-07-04,,Active,M3,10637
+10508,MB040508,Swati Kulkarni,Operations Officer,Branch Operations,1049,2004-08-16,,Active,M2,10507
+10509,MB130509,Ramesh Sharma,Teller,Branch Operations,1049,2013-03-02,,Active,C1,10507
+10510,MB210510,Shalini Patil,Teller,Branch Operations,1049,2021-02-06,,Active,C1,10507
+10511,MB180511,Arun Mukherjee,Personal Banker,Branch Banking,1049,2018-06-04,,Active,M1,10507
+10512,MB250512,Harish Nair,Sales Officer,Retail Liabilities Sales,1049,2025-12-30,,Active,M1,10507
+10513,MB160513,Joseph Kumar,Relationship Manager,Wealth & Priority Banking,1049,2016-10-19,,Active,M3,10507
+10514,MB060514,Tanvi Pillai,Credit Officer,Retail Assets,1049,2006-01-30,,Active,M3,10507
+10515,MB160515,Srinivas Jain,Relationship Manager,Wealth & Priority Banking,1049,2016-07-24,,Active,M3,10507
+10516,MB170516,Aishwarya Jain,Teller,Branch Operations,1049,2017-08-18,,Active,C1,10507
+10517,MB040517,Abhishek Deshpande,Sales Officer,Retail Liabilities Sales,1049,2004-12-24,,Active,M1,10507
+10518,MB020518,Divya Tiwari,Branch Manager,Branch Banking,1050,2002-11-21,,Active,M3,10636
+10519,MB200519,Deepak Dsouza,Operations Officer,Branch Operations,1050,2020-11-27,,Active,M2,10518
+10520,MB260520,Gaurav Sheikh,Teller,Branch Operations,1050,2026-01-22,,Active,C1,10518
+10521,MB120521,Pradeep Shah,Teller,Branch Operations,1050,2012-05-07,,Active,C1,10518
+10522,MB130522,Dinesh Yadav,Personal Banker,Branch Banking,1050,2013-04-06,,Active,M1,10518
+10523,MB250523,Geeta Joshi,Sales Officer,Retail Liabilities Sales,1050,2025-05-15,,Active,M1,10518
+10524,MB150524,Arjun Kulkarni,Relationship Manager,Wealth & Priority Banking,1050,2015-03-06,,Active,M2,10518
+10525,MB080525,Rekha Singh,Credit Officer,Retail Assets,1050,2008-04-06,,Active,M2,10518
+10526,MB030526,Arjun Agarwal,Relationship Manager,Wealth & Priority Banking,1050,2003-10-02,,Active,M3,10518
+10527,MB240527,Kavita Pandey,Teller,Branch Operations,1050,2024-04-28,,Active,C1,10518
+10528,MB230528,Manoj Yadav,Sales Officer,Retail Liabilities Sales,1050,2023-09-22,,Active,M1,10518
+10529,MB110529,Ashok Dsouza,Sales Officer,Retail Liabilities Sales,1050,2011-05-24,2013-01-19,Retired,M1,
+10530,MB190530,Pooja Shah,Credit Officer,Retail Assets,1050,2019-07-27,2020-08-28,Terminated,M2,
+10531,MB180531,Anjali Saxena,Branch Manager,Branch Banking,1051,2018-07-10,,Active,M3,10633
+10532,MB180532,Naveen Iyer,Operations Officer,Branch Operations,1051,2018-11-10,,Active,M2,10531
+10533,MB250533,Dinesh Gill,Teller,Branch Operations,1051,2025-01-01,,Active,C1,10531
+10534,MB130534,Siddharth Naidu,Teller,Branch Operations,1051,2013-01-06,,Active,C1,10531
+10535,MB160535,Faisal Shetty,Personal Banker,Branch Banking,1051,2016-06-21,,Active,M1,10531
+10536,MB230536,Manoj Sandhu,Sales Officer,Retail Liabilities Sales,1051,2023-05-14,,Active,M1,10531
+10537,MB150537,Komal Kapoor,Relationship Manager,Wealth & Priority Banking,1051,2015-08-27,,Active,M2,10531
+10538,MB190538,Dinesh Patel,Credit Officer,Retail Assets,1051,2019-04-12,,Active,M3,10531
+10539,MB180539,Imran Pandey,Operations Officer,Branch Operations,1051,2018-09-29,2024-07-05,Terminated,M2,
+10540,MB100540,Harpreet Shetty,Operations Officer,Branch Operations,1051,2010-11-14,2013-08-08,Resigned,M2,
+10541,MB240541,Ramesh Shetty,Branch Manager,Branch Banking,1052,2024-02-17,,Active,M4,10633
+10542,MB240542,Joseph Rao,Operations Officer,Branch Operations,1052,2024-11-11,,Active,M2,10541
+10543,MB240543,Thomas Shetty,Teller,Branch Operations,1052,2024-09-20,,Active,C1,10541
+10544,MB240544,Sunita Nair,Teller,Branch Operations,1052,2024-04-01,,Active,C1,10541
+10545,MB250545,Sunil Mukherjee,Personal Banker,Branch Banking,1052,2025-04-10,,Active,M1,10541
+10546,MB230546,Anil Sandhu,Sales Officer,Retail Liabilities Sales,1052,2023-02-27,,Active,M1,10541
+10547,MB240547,Lakshmi Tiwari,Relationship Manager,Wealth & Priority Banking,1052,2024-03-31,,Active,M2,10541
+10548,MB250548,Pallavi Yadav,Credit Officer,Retail Assets,1052,2025-09-06,,Active,M2,10541
+10549,MB250549,Divya Gupta,Relationship Manager,Wealth & Priority Banking,1052,2025-09-19,,Active,M2,10541
+10550,MB240550,Ajay Kumar,Teller,Branch Operations,1052,2024-06-21,,Active,C1,10541
+10551,MB230551,Asha Sandhu,Sales Officer,Retail Liabilities Sales,1052,2023-03-21,,Active,M1,10541
+10552,MB220552,Rahul Gill,Operations Officer,Branch Operations,1052,2022-11-09,2024-05-26,Retired,M2,
+10553,MB220553,Rajesh Khan,Sales Officer,Retail Liabilities Sales,1052,2022-11-09,2025-04-19,Resigned,M1,
+10554,MB120554,Joseph Chavan,Branch Manager,Branch Banking,1053,2012-05-12,,Active,M4,10637
+10555,MB180555,Mohit Gill,Operations Officer,Branch Operations,1053,2018-04-01,,Active,M2,10554
+10556,MB150556,Rohan Naidu,Teller,Branch Operations,1053,2015-06-17,,Active,C1,10554
+10557,MB200557,Harish Bhat,Teller,Branch Operations,1053,2020-04-08,,Active,C1,10554
+10558,MB260558,Harish Yadav,Personal Banker,Branch Banking,1053,2026-06-23,,Active,M1,10554
+10559,MB230559,Priya Mukherjee,Sales Officer,Retail Liabilities Sales,1053,2023-01-31,,Active,M1,10554
+10560,MB200560,Kavita Sharma,Relationship Manager,Wealth & Priority Banking,1053,2020-08-01,,Active,M3,10554
+10561,MB180561,Nitin Dsouza,Credit Officer,Retail Assets,1053,2018-12-06,,Active,M3,10554
+10562,MB260562,Abhishek Agarwal,Relationship Manager,Wealth & Priority Banking,1053,2026-04-16,,Active,M2,10554
+10563,MB150563,Imran Malhotra,Teller,Branch Operations,1053,2015-01-12,,Active,C1,10554
+10564,MB180564,Asha Choudhary,Sales Officer,Retail Liabilities Sales,1053,2018-05-23,,Active,M1,10554
+10565,MB130565,Prakash Sandhu,Credit Officer,Retail Assets,1053,2013-07-19,2016-07-02,Resigned,M2,
+10566,MB180566,Arun Kumar,Branch Manager,Branch Banking,1054,2018-07-09,,Active,M3,10636
+10567,MB080567,Srinivas Sandhu,Operations Officer,Branch Operations,1054,2008-07-15,,Active,M2,10566
+10568,MB160568,Gaurav Sheikh,Teller,Branch Operations,1054,2016-06-12,,Active,C1,10566
+10569,MB070569,Deepak Verma,Teller,Branch Operations,1054,2007-11-03,,Active,C1,10566
+10570,MB140570,Abhishek Nair,Personal Banker,Branch Banking,1054,2014-10-07,,Active,M1,10566
+10571,MB220571,Manoj Tiwari,Sales Officer,Retail Liabilities Sales,1054,2022-11-24,,Active,M1,10566
+10572,MB070572,Ashok Shetty,Relationship Manager,Wealth & Priority Banking,1054,2007-11-09,,Active,M3,10566
+10573,MB120573,Manisha Agarwal,Credit Officer,Retail Assets,1054,2012-04-14,,Active,M2,10566
+10574,MB990574,Vikram Banerjee,Relationship Manager,Wealth & Priority Banking,1054,1999-01-14,,Active,M3,10566
+10575,MB170575,Mahesh Rao,Teller,Branch Operations,1054,2017-02-09,,Active,C1,10566
+10576,MB000576,Suresh Bhat,Sales Officer,Retail Liabilities Sales,1054,2000-10-09,,Active,M1,10566
+10577,MB190577,Ajay Kulkarni,Personal Banker,Branch Banking,1054,2019-08-20,2025-12-28,Terminated,M1,
+10578,MB210578,Harpreet Mishra,Branch Manager,Branch Banking,1055,2021-03-06,,Active,M4,10636
+10579,MB220579,Pooja Pandey,Operations Officer,Branch Operations,1055,2022-10-31,,Active,M2,10578
+10580,MB190580,Sneha Patil,Teller,Branch Operations,1055,2019-12-14,,Active,C1,10578
+10581,MB200581,Sunita Choudhary,Teller,Branch Operations,1055,2020-07-24,,Active,C1,10578
+10582,MB240582,Nitin Kumar,Personal Banker,Branch Banking,1055,2024-10-25,,Active,M1,10578
+10583,MB190583,Harpreet Chatterjee,Sales Officer,Retail Liabilities Sales,1055,2019-05-07,,Active,M1,10578
+10584,MB250584,Suresh Nair,Relationship Manager,Wealth & Priority Banking,1055,2025-03-09,,Active,M3,10578
+10585,MB200585,Faisal Yadav,Credit Officer,Retail Assets,1055,2020-10-05,,Active,M3,10578
+10586,MB220586,Radhika Mishra,Relationship Manager,Wealth & Priority Banking,1055,2022-09-25,,Active,M2,10578
+10587,MB250587,Vikram Sharma,Teller,Branch Operations,1055,2025-01-29,,Active,C1,10578
+10588,MB240588,Dinesh Pandey,Sales Officer,Retail Liabilities Sales,1055,2024-08-01,,Active,M1,10578
+10589,MB240589,Venkatesh Naidu,Branch Manager,Branch Banking,1056,2024-05-13,,Active,M3,10633
+10590,MB160590,Ayesha Patil,Operations Officer,Branch Operations,1056,2016-08-16,,Active,M2,10589
+10591,MB190591,Harleen Pandey,Teller,Branch Operations,1056,2019-04-21,,Active,C1,10589
+10592,MB190592,Ajay Sinha,Teller,Branch Operations,1056,2019-07-09,,Active,C1,10589
+10593,MB240593,Harleen Pandey,Personal Banker,Branch Banking,1056,2024-11-29,,Active,M1,10589
+10594,MB250594,Ajay Patil,Sales Officer,Retail Liabilities Sales,1056,2025-07-10,,Active,M1,10589
+10595,MB200595,Gaurav Mishra,Relationship Manager,Corporate Banking,1056,2020-03-10,,Active,M3,10589
+10596,MB180596,Aishwarya Banerjee,Credit Officer,Retail Assets,1056,2018-05-15,,Active,M2,10589
+10597,MB190597,Ramesh Pillai,Relationship Manager,Corporate Banking,1056,2019-08-25,,Active,M2,10589
+10598,MB170598,Deepak Patil,Teller,Branch Operations,1056,2017-04-05,,Active,C1,10589
+10599,MB210599,Amit Pillai,Sales Officer,Retail Liabilities Sales,1056,2021-07-12,,Active,M1,10589
+10600,MB200600,Sachin Gill,Teller,Branch Operations,1056,2020-08-31,2022-01-31,Resigned,C1,
+10601,MB180601,Dinesh Patel,Personal Banker,Branch Banking,1056,2018-08-16,2024-10-10,Resigned,M1,
+10602,MB230602,Nitin Patil,Branch Manager,Branch Banking,1057,2023-10-11,,Active,M3,10633
+10603,MB210603,Gurpreet Pandey,Operations Officer,Branch Operations,1057,2021-01-01,,Active,M2,10602
+10604,MB220604,Manoj Gill,Teller,Branch Operations,1057,2022-12-16,,Active,C1,10602
+10605,MB230605,Sunita Bhat,Teller,Branch Operations,1057,2023-04-21,,Active,C1,10602
+10606,MB200606,Padma Kumar,Personal Banker,Branch Banking,1057,2020-08-29,,Active,M1,10602
+10607,MB230607,Manoj Jain,Sales Officer,Retail Liabilities Sales,1057,2023-03-14,,Active,M1,10602
+10608,MB200608,Simran Chatterjee,Relationship Manager,Wealth & Priority Banking,1057,2020-08-18,,Active,M3,10602
+10609,MB240609,Lakshmi Dsouza,Credit Officer,Retail Assets,1057,2024-06-15,,Active,M2,10602
+10610,MB240610,Sneha Mukherjee,Relationship Manager,Wealth & Priority Banking,1057,2024-06-03,,Active,M3,10602
+10611,MB220611,Vivek Dsouza,Teller,Branch Operations,1057,2022-01-05,,Active,C1,10602
+10612,MB210612,Usha Iyer,Sales Officer,Retail Liabilities Sales,1057,2021-08-14,,Active,M1,10602
+10613,MB200613,Ashok Sharma,Personal Banker,Branch Banking,1057,2020-11-22,2025-08-23,Resigned,M1,
+10614,MB150614,Sandeep Gill,Branch Manager,Branch Banking,1058,2015-06-15,,Active,M4,10633
+10615,MB010615,Srinivas Banerjee,Operations Officer,Branch Operations,1058,2001-06-26,,Active,M2,10614
+10616,MB090616,Harpreet Verma,Teller,Branch Operations,1058,2009-10-23,,Active,C1,10614
+10617,MB110617,Kunal Das,Teller,Branch Operations,1058,2011-04-11,,Active,C1,10614
+10618,MB030618,Siddharth Pillai,Personal Banker,Branch Banking,1058,2003-04-28,,Active,M1,10614
+10619,MB200619,Mohit Tiwari,Sales Officer,Retail Liabilities Sales,1058,2020-04-13,,Active,M1,10614
+10620,MB150620,Vikram Verma,Relationship Manager,Wealth & Priority Banking,1058,2015-08-19,,Active,M2,10614
+10621,MB990621,Imran Dsouza,Credit Officer,Retail Assets,1058,1999-09-14,,Active,M2,10614
+10622,MB110622,Naveen Sheikh,Operations Officer,Branch Operations,1059,2011-05-01,,Active,M2,10634
+10623,MB170623,Usha Sharma,Teller,Branch Operations,1059,2017-04-23,,Active,C1,10634
+10624,MB110624,Harpreet Mishra,Personal Banker,Branch Banking,1059,2011-05-24,2020-08-15,Terminated,M1,
+10625,MB160625,Kunal Sheikh,Branch Manager,Branch Banking,1060,2016-06-18,,Active,M3,10635
+10626,MB120626,Thomas Patil,Operations Officer,Branch Operations,1060,2012-11-08,,Active,M2,10625
+10627,MB130627,Sunita Banerjee,Teller,Branch Operations,1060,2013-10-28,,Active,C1,10625
+10628,MB260628,Divya Khan,Teller,Branch Operations,1060,2026-01-14,,Active,C1,10625
+10629,MB130629,Prakash Saxena,Personal Banker,Branch Banking,1060,2013-06-28,,Active,M1,10625
+10630,MB260630,Radhika Das,Sales Officer,Retail Liabilities Sales,1060,2026-06-26,,Active,M1,10625
+10631,MB190631,Tanvi Jain,Relationship Manager,Wealth & Priority Banking,1060,2019-01-13,,Active,M3,10625
+10632,MB140632,Prakash Rao,Credit Officer,Retail Assets,1060,2014-01-27,,Active,M2,10625
+10633,MB220633,Sandeep Singh,Regional Head,Regional Office,1001,2022-08-29,,Active,M6,
+10634,MB210634,Neha Iyer,Regional Head,Regional Office,1002,2021-01-31,,Active,M5,
+10635,MB250635,Geeta Gupta,Regional Head,Regional Office,1003,2025-05-13,,Active,M6,
+10636,MB200636,Rekha Bhat,Regional Head,Regional Office,1004,2020-06-07,,Active,M5,
+10637,MB260637,Arun Pandey,Regional Head,Regional Office,1006,2026-04-08,,Active,M6,
+10638,MB020638,Kunal Sinha,Regional Head,Regional Office,1009,2002-12-17,,Active,M6,
