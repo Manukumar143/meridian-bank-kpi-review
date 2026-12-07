@@ -40,3 +40,4 @@ group by customer_group
 order by customer_group;
 
 -- Result: Active = 2775, Churned = 106, Never transacted = 119 , total = 3000 customers
+-- Churn rate = churned / all customers = 106 / 3000 = 3.53%
